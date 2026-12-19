@@ -1,0 +1,5 @@
+data/raw/*.pdf
+data/interim/
+__pycache__/
+*.pyc
+.DS_Store

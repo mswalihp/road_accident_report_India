@@ -1,0 +1,116 @@
+indicator,definition,formula,source,caveat
+accidents,Number of accidents (2024),accidents,"Annex 2-5, 8",Raw counts mostly reflect population size; use rates for comparison.
+fatal_accidents,Number of fatal accidents (2024),fatal_accidents,"Annex 2-5, 8",Raw counts mostly reflect population size; use rates for comparison.
+killed,Number of killed (2024),killed,"Annex 2-5, 8",Raw counts mostly reflect population size; use rates for comparison.
+injured,Number of injured (2024),injured,"Annex 2-5, 8",Raw counts mostly reflect population size; use rates for comparison.
+grievous_injured,Number of grievous injured (2024),grievous_injured,"Annex 2-5, 8",Raw counts mostly reflect population size; use rates for comparison.
+minor_injured,Number of minor injured (2024),minor_injured,"Annex 2-5, 8",Raw counts mostly reflect population size; use rates for comparison.
+ksi,Number of ksi (2024),ksi,"Annex 2-5, 8",Raw counts mostly reflect population size; use rates for comparison.
+population,"Population 2024 (RGI projection, back-calculated)",accidents / accidents_per_lakh_pop x 1e5 (inverse-variance combined),Annex 2-4,Back-calculated; error < 1% for all States/UTs.
+vehicles_2022,"Registered motor vehicles, 31 Mar 2022 (back-calculated)",N / rate_per_10k_vehicles x 1e4,Annex 2-4,Latest year available in report is 2022.
+road_km_2022,"Total road length km, 2022 provisional (back-calculated)",N / rate_per_10k_km x 1e4,Annex 2-4,Excludes JRY roads.
+accidents_per_lakh_pop,"accidents per 100,000 population",accidents / population x 1e5,"Annex 2-4, 8",
+accidents_per_10k_vehicles,"accidents per 10,000 registered vehicles",accidents(2024) / vehicles(2022) x 1e4,"Annex 2-4, 8",Uses 2022 vehicle stock: overstates 2024 rate by roughly the 2022-24 fleet growth; registration state != state of operation (e.g. Delhi/Chandigarh/Puducherry).
+accidents_per_1000km_road,"accidents per 1,000 km of road",accidents(2024) / road_km(2022) x 1e3,Annex 2-4,"Total network length; rural roads dominate the denominator, so dense urban UTs score very high."
+killed_per_lakh_pop,"deaths per 100,000 population",killed / population x 1e5,"Annex 2-4, 8",
+killed_per_10k_vehicles,"deaths per 10,000 registered vehicles",killed(2024) / vehicles(2022) x 1e4,"Annex 2-4, 8",Uses 2022 vehicle stock: overstates 2024 rate by roughly the 2022-24 fleet growth; registration state != state of operation (e.g. Delhi/Chandigarh/Puducherry).
+killed_per_1000km_road,"deaths per 1,000 km of road",killed(2024) / road_km(2022) x 1e3,Annex 2-4,"Total network length; rural roads dominate the denominator, so dense urban UTs score very high."
+injured_per_lakh_pop,"injured per 100,000 population",injured / population x 1e5,"Annex 2-4, 8",
+injured_per_10k_vehicles,"injured per 10,000 registered vehicles",injured(2024) / vehicles(2022) x 1e4,"Annex 2-4, 8",Uses 2022 vehicle stock: overstates 2024 rate by roughly the 2022-24 fleet growth; registration state != state of operation (e.g. Delhi/Chandigarh/Puducherry).
+injured_per_1000km_road,"injured per 1,000 km of road",injured(2024) / road_km(2022) x 1e3,Annex 2-4,"Total network length; rural roads dominate the denominator, so dense urban UTs score very high."
+grievous_injured_per_lakh_pop,"grievously injured per 100,000 population",grievous_injured / population x 1e5,"Annex 2-4, 8",
+grievous_injured_per_10k_vehicles,"grievously injured per 10,000 registered vehicles",grievous_injured(2024) / vehicles(2022) x 1e4,"Annex 2-4, 8",Uses 2022 vehicle stock: overstates 2024 rate by roughly the 2022-24 fleet growth; registration state != state of operation (e.g. Delhi/Chandigarh/Puducherry).
+grievous_injured_per_1000km_road,"grievously injured per 1,000 km of road",grievous_injured(2024) / road_km(2022) x 1e3,Annex 2-4,"Total network length; rural roads dominate the denominator, so dense urban UTs score very high."
+ksi_per_lakh_pop,"killed or seriously injured per 100,000 population",ksi / population x 1e5,"Annex 2-4, 8",
+ksi_per_10k_vehicles,"killed or seriously injured per 10,000 registered vehicles",ksi(2024) / vehicles(2022) x 1e4,"Annex 2-4, 8",Uses 2022 vehicle stock: overstates 2024 rate by roughly the 2022-24 fleet growth; registration state != state of operation (e.g. Delhi/Chandigarh/Puducherry).
+ksi_per_1000km_road,"killed or seriously injured per 1,000 km of road",ksi(2024) / road_km(2022) x 1e3,Annex 2-4,"Total network length; rural roads dominate the denominator, so dense urban UTs score very high."
+killed_per_lakh_pop_2021,"Deaths per 100,000 population, 2021",,Annex 3,
+killed_per_lakh_pop_change_2021_24,Change in deaths per lakh population 2021->2024,,Annex 3,
+severity,Deaths per 100 accidents,100 x killed/accidents,Annex 2-3,High values can signal under-reporting of non-fatal crashes as well as genuinely severe crashes.
+ksi_per_100_acc,Killed or seriously injured per 100 accidents,100 x (killed + grievous)/accidents,"Annex 2, 3, 8",
+killed_per_fatal_accident,Deaths per fatal accident,killed / fatal_accidents,"Annex 3, 5","Higher = more multi-casualty crashes (buses, overloaded vehicles)."
+grievous_share_of_injured_pct,Grievous injuries as % of all injuries,,Annex 8,
+ksi_standardised,KSI with serious injuries standardised: killed + injured x national grievous share,killed + injured x 0.463,"Annex 3, 4, 8",Removes state differences in grievous/minor classification; assumes the national severity mix of injuries.
+ksi_standardised_per_lakh_pop,"Standardised KSI per 100,000 population",,"Annex 3, 4, 8",Preferred over raw KSI for cross-state ranking.
+deaths_share_of_ksi_pct,Deaths as % of KSI,,"Annex 3, 8",
+nh_share_of_deaths_pct,% of deaths on National Highways,,"Annex 3, 10, 15, 19",
+nh_severity,Deaths per 100 accidents on National Highways,,Annex 9-19,
+sh_share_of_deaths_pct,% of deaths on State Highways,,"Annex 3, 10, 15, 19",
+sh_severity,Deaths per 100 accidents on State Highways,,Annex 9-19,
+other_share_of_deaths_pct,% of deaths on Other roads,,"Annex 3, 10, 15, 19",
+other_severity,Deaths per 100 accidents on Other roads,,Annex 9-19,
+nh_nhai_severity,Deaths per 100 accidents on NH maintained by NHAI,,Annex 13A,"NH length by agency is not in the report, so only severity (not rate per km) can be compared."
+nh_pwd_severity,Deaths per 100 accidents on NH maintained by State PWD,,Annex 13A,"NH length by agency is not in the report, so only severity (not rate per km) can be compared."
+ped_deaths,Pedestrians (victims) killed,,Annex 29,
+ped_share_of_deaths_pct,Pedestrians as % of deaths,,Annex 29,
+cyc_deaths,Bicycles (victims) killed,,Annex 29,
+cyc_share_of_deaths_pct,Bicycles as % of deaths,,Annex 29,
+tw_deaths,Two Wheelers (victims) killed,,Annex 29,
+tw_share_of_deaths_pct,Two Wheelers as % of deaths,,Annex 29,
+car_deaths,"Cars, Taxis, Vans & LMV (victims) killed",,Annex 29,
+car_share_of_deaths_pct,"Cars, Taxis, Vans & LMV as % of deaths",,Annex 29,
+truck_deaths,Trucks/Lorries (victims) killed,,Annex 29,
+truck_share_of_deaths_pct,Trucks/Lorries as % of deaths,,Annex 29,
+bus_deaths,Buses (victims) killed,,Annex 29,
+bus_share_of_deaths_pct,Buses as % of deaths,,Annex 29,
+auto_deaths,Auto Rickshaws (victims) killed,,Annex 29,
+auto_share_of_deaths_pct,Auto Rickshaws as % of deaths,,Annex 29,
+vru_share_of_deaths_pct,Vulnerable road users (pedestrians + cyclists + two-wheeler users) as % of deaths,,Annex 29,
+ped_deaths_per_lakh_pop,Pedestrian deaths per lakh population,,Annex 29,
+tw_deaths_per_lakh_pop,Two-wheeler deaths per lakh population,,Annex 29,
+ped_killed_by_truck_pct,% of pedestrian deaths where impacting vehicle was Trucks/Lorries,,Annex 29(a),
+ped_killed_by_car_pct,"% of pedestrian deaths where impacting vehicle was Cars, Taxis, Vans & LMV",,Annex 29(a),
+ped_killed_by_tw_pct,% of pedestrian deaths where impacting vehicle was Two Wheelers,,Annex 29(a),
+ped_killed_by_others_pct,% of pedestrian deaths where impacting vehicle was Others,,Annex 29(a),
+truck_bus_impacting_share_of_killed_pct,% of deaths where the impacting vehicle was a truck or bus,,Annex 26,
+overspeed_share_of_deaths_pct,% of deaths attributed to Over-speeding,,Annex 35,Police-recorded cause from FIR; drunk driving in particular is widely under-recorded.
+drunk_share_of_deaths_pct,% of deaths attributed to Drunken driving / alcohol & drugs,,Annex 35,Police-recorded cause from FIR; drunk driving in particular is widely under-recorded.
+wrongside_share_of_deaths_pct,% of deaths attributed to Driving on wrong side,,Annex 35,Police-recorded cause from FIR; drunk driving in particular is widely under-recorded.
+mobile_share_of_deaths_pct,% of deaths attributed to Use of mobile phone,,Annex 35,Police-recorded cause from FIR; drunk driving in particular is widely under-recorded.
+redlight_share_of_deaths_pct,% of deaths attributed to Jumping red light,,Annex 35,Police-recorded cause from FIR; drunk driving in particular is widely under-recorded.
+violation_other_share_of_deaths_pct,% of deaths attributed to Others,,Annex 35,Police-recorded cause from FIR; drunk driving in particular is widely under-recorded.
+overspeed_severity,Deaths per 100 over-speeding accidents,,Annex 35,
+wrongside_severity,Deaths per 100 wrong-side accidents,,Annex 35,
+unlicensed_share_of_acc_pct,% of accidents where driver had no licence or only a learner's licence,,Annex 36,
+no_helmet_deaths,Persons killed not wearing a helmet,,Annex 37,
+no_helmet_share_of_tw_deaths_pct,Helmet non-use deaths as % of two-wheeler deaths (proxy for non-compliance among fatalities),no_helmet_deaths / tw_deaths,"Annex 37, 29",Values above 100% are internally inconsistent and indicate recording problems.
+no_seatbelt_deaths,Persons killed not wearing a seat belt,,Annex 38,
+no_seatbelt_share_of_4w_deaths_pct,Seat-belt non-use deaths as % of car/LMV + truck + bus occupant deaths,,"Annex 38, 29",Bus passengers usually have no belts; treat as indicative.
+hit_and_run_share_of_deaths_pct,% of deaths in hit-and-run crashes,,Annex 20,
+head_on_share_of_deaths_pct,% of deaths in head-on collisions,,Annex 20,
+potholes_roadworks_deaths,Deaths at potholes or road works,,Annex 22,
+overloaded_share_of_deaths_pct,% of deaths involving overloaded vehicles,,Annex 28,
+old_vehicle_share_of_deaths_pct,% of deaths (with known vehicle age) involving vehicles >15 years old,,Annex 27,
+rural_share_of_deaths_pct,% of deaths in rural areas,,Annex 39,
+rural_severity,"Deaths per 100 accidents, rural",,Annex 39,
+urban_severity,"Deaths per 100 accidents, urban",,Annex 39,
+night_share_of_acc_pct,% of accidents between 18:00 and 06:00,,Annex 42,Deaths by time of day are not published.
+peak_month_deaths,Month with most deaths,,Annex 41,
+monthly_deaths_cv_pct,Seasonality: coefficient of variation of monthly deaths,,Annex 41,
+rain_fog_share_of_deaths_pct,% of deaths in rain or fog,,Annex 25,
+female_share_of_deaths_pct,Women as % of deaths,,Annex 30,
+age_18_35_share_of_deaths_pct,18-35 year-olds as % of deaths,,Annex 30,
+child_deaths,Persons under 18 killed,,Annex 30,
+million_plus_city_share_of_acc_pct,% of state accidents occurring in its million-plus cities,,"Table 6.2, Annex 2",
+injured_per_death,Injured persons per death,injured/killed,"Annex 3,4",Signals fuller reporting when HIGHER
+grievous_per_death,Grievously injured per death,grievous/killed,"Annex 3,8",Signals fuller reporting when HIGHER
+minor_per_grievous,Minor injuries per grievous injury,minor/grievous,Annex 8,Signals fuller reporting when HIGHER
+accidents_per_death,Accidents per death,accidents/killed,"Annex 2,3",Signals fuller reporting when HIGHER
+non_injury_acc_share_pct,% of recorded accidents with no injury (damage-only),,Annex 7,Signals fuller reporting when HIGHER
+minor_injury_acc_share_pct,% of recorded accidents whose worst outcome is a minor injury,,Annex 7,Signals fuller reporting when HIGHER
+fatal_acc_share_pct,% of recorded accidents that are fatal,,Annex 7,Signals fuller reporting when LOWER
+severity_rear_side_collisions,Deaths per 100 rear/side-impact accidents (crash type little affected by hills or curves),,Annex 20,Signals fuller reporting when LOWER
+severity_urban,Deaths per 100 urban accidents (low-speed setting),,Annex 39,Signals fuller reporting when LOWER
+unknown_violation_others_pct,% recorded as unknown/other: violation others,,"Annex 27,28,30,35,36,42",Signals fuller reporting when LOWER
+unknown_licence_not_known_pct,% recorded as unknown/other: licence not known,,"Annex 27,28,30,35,36,42",Signals fuller reporting when LOWER
+unknown_vehicle_age_not_known_pct,% recorded as unknown/other: vehicle age not known,,"Annex 27,28,30,35,36,42",Signals fuller reporting when LOWER
+unknown_load_not_known_pct,% recorded as unknown/other: load not known,,"Annex 27,28,30,35,36,42",Signals fuller reporting when LOWER
+unknown_time_unknown_pct,% recorded as unknown/other: time unknown,,"Annex 27,28,30,35,36,42",Signals fuller reporting when LOWER
+unknown_victim_age_not_known_pct,% recorded as unknown/other: victim age not known,,"Annex 27,28,30,35,36,42",Signals fuller reporting when LOWER
+unknown_fields_mean_pct,Mean % 'unknown/other' across six recorded fields,,"Annex 27,28,30,35,36,42",Signals fuller reporting when LOWER
+helmet_inconsistency_flag,1 if helmet non-use deaths exceed two-wheeler deaths (internal inconsistency),,"Annex 29,37",Signals fuller reporting when 0
+seatbelt_inconsistency_flag,1 if seat-belt non-use deaths exceed car/LMV+truck+bus occupant deaths (internal inconsistency),,"Annex 29,38",Signals fuller reporting when 0
+reporting_completeness_score,"Composite 0-100 (percentile among States/UTs with >=100 deaths) of the mean z-score of log(injured per death), log(accidents per death), log(1+% damage-only accidents)",percentile(mean z),"Annex 2,3,4,7,8","Relative, not absolute: 100 = best-reporting pattern among states, not 'complete'."
+injury_recording_ratio_pct,"Recorded injuries as % of what would be recorded at the benchmark ratio (4.24 injured per death = median of top-quartile states: HP, JK, KA, KL, MP, PY, TN)","min(100, injured / (killed x benchmark))","Annex 3,4","Assumes deaths are well recorded (30-day rule, FIR mandatory) and that the true injury:death ratio is similar across states; real differences in speed/terrain remain."
+implied_unrecorded_injuries,Injuries 'missing' versus the benchmark,"max(0, killed x benchmark - injured)","Annex 3,4",Illustrative order of magnitude only.
+injury_classification_flag,Flags states whose grievous share of injuries is <15% or >85% (national 46%),grievous/injured,Annex 8,Grievous vs minor is classified very differently across states; KSI comparisons between flagged states and others are unreliable.

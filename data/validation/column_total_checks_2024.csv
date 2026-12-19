@@ -1,0 +1,958 @@
+source,year,road_category,dim1,cat1,dim2,cat2,victim_group,metric,sum_of_parts,printed_total,diff,check
+Annexure 10,2021,National Highways,,,,,,killed,56007.0,56007.0,0.0,column_total
+Annexure 10,2022,National Highways,,,,,,killed,61038.0,61038.0,0.0,column_total
+Annexure 10,2023,National Highways,,,,,,killed,63112.0,63112.0,0.0,column_total
+Annexure 10,2024,National Highways,,,,,,killed,64772.0,64772.0,0.0,column_total
+Annexure 11,2021,National Highways,,,,,,injured,117765.0,117765.0,0.0,column_total
+Annexure 11,2022,National Highways,,,,,,injured,144352.0,144352.0,0.0,column_total
+Annexure 11,2023,National Highways,,,,,,injured,143031.0,143031.0,0.0,column_total
+Annexure 11,2024,National Highways,,,,,,injured,145868.0,145868.0,0.0,column_total
+Annexure 12,2021,National Highways,,,,,,fatal_accidents,50953.0,50953.0,0.0,column_total
+Annexure 12,2022,National Highways,,,,,,fatal_accidents,55571.0,55571.0,0.0,column_total
+Annexure 12,2023,National Highways,,,,,,fatal_accidents,57467.0,57467.0,0.0,column_total
+Annexure 12,2024,National Highways,,,,,,fatal_accidents,59043.0,59043.0,0.0,column_total
+Annexure 13,2024,National Highways,,,,,,grievous_injured,66266.0,66266.0,0.0,column_total
+Annexure 13,2024,National Highways,,,,,,injured,145868.0,145868.0,0.0,column_total
+Annexure 13,2024,National Highways,,,,,,minor_injured,79602.0,79602.0,0.0,column_total
+Annexure 13A,2024,National Highways,nh_agency,NHAI,,,,accidents,108240.0,108240.0,0.0,column_total
+Annexure 13A,2024,National Highways,nh_agency,NHAI,,,,killed,49675.0,49675.0,0.0,column_total
+Annexure 13A,2024,National Highways,nh_agency,Other department,,,,accidents,7600.0,7600.0,0.0,column_total
+Annexure 13A,2024,National Highways,nh_agency,Other department,,,,killed,3099.0,3099.0,0.0,column_total
+Annexure 13A,2024,National Highways,nh_agency,State PWD,,,,accidents,35118.0,35118.0,0.0,column_total
+Annexure 13A,2024,National Highways,nh_agency,State PWD,,,,killed,11998.0,11998.0,0.0,column_total
+Annexure 13A,2024,National Highways,nh_agency,Total,,,,accidents,150958.0,150958.0,0.0,column_total
+Annexure 13A,2024,National Highways,nh_agency,Total,,,,killed,64772.0,64772.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Auto Rickshaws,nh_agency,NHAI,,accidents,2996.0,2996.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Auto Rickshaws,nh_agency,NHAI,,killed,1189.0,1189.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Auto Rickshaws,nh_agency,Other department,,accidents,320.0,320.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Auto Rickshaws,nh_agency,Other department,,killed,99.0,99.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Auto Rickshaws,nh_agency,State PWD,,accidents,1420.0,1420.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Auto Rickshaws,nh_agency,State PWD,,killed,355.0,355.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Bicycles,nh_agency,NHAI,,accidents,1612.0,1612.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Bicycles,nh_agency,NHAI,,killed,792.0,792.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Bicycles,nh_agency,Other department,,accidents,216.0,216.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Bicycles,nh_agency,Other department,,killed,90.0,90.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Bicycles,nh_agency,State PWD,,accidents,366.0,366.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Bicycles,nh_agency,State PWD,,killed,181.0,181.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Buses,nh_agency,NHAI,,accidents,3303.0,3303.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Buses,nh_agency,NHAI,,killed,1340.0,1340.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Buses,nh_agency,Other department,,accidents,255.0,255.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Buses,nh_agency,Other department,,killed,101.0,101.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Buses,nh_agency,State PWD,,accidents,1663.0,1663.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Buses,nh_agency,State PWD,,killed,283.0,283.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,"Cars, Taxis, Vans & LMV",nh_agency,NHAI,,accidents,20838.0,20838.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,"Cars, Taxis, Vans & LMV",nh_agency,NHAI,,killed,8050.0,8050.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,"Cars, Taxis, Vans & LMV",nh_agency,Other department,,accidents,1636.0,1636.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,"Cars, Taxis, Vans & LMV",nh_agency,Other department,,killed,579.0,579.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,"Cars, Taxis, Vans & LMV",nh_agency,State PWD,,accidents,8481.0,8481.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,"Cars, Taxis, Vans & LMV",nh_agency,State PWD,,killed,1736.0,1736.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Other Non-Motorised Vehicles (incl. E-rickshaw),nh_agency,NHAI,,accidents,766.0,766.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Other Non-Motorised Vehicles (incl. E-rickshaw),nh_agency,NHAI,,killed,301.0,301.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Other Non-Motorised Vehicles (incl. E-rickshaw),nh_agency,Other department,,accidents,111.0,111.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Other Non-Motorised Vehicles (incl. E-rickshaw),nh_agency,Other department,,killed,51.0,51.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Other Non-Motorised Vehicles (incl. E-rickshaw),nh_agency,State PWD,,accidents,209.0,209.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Other Non-Motorised Vehicles (incl. E-rickshaw),nh_agency,State PWD,,killed,90.0,90.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Others,nh_agency,NHAI,,accidents,6549.0,6549.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Others,nh_agency,NHAI,,killed,2926.0,2926.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Others,nh_agency,Other department,,accidents,502.0,502.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Others,nh_agency,Other department,,killed,223.0,223.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Others,nh_agency,State PWD,,accidents,1718.0,1718.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Others,nh_agency,State PWD,,killed,627.0,627.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Pedestrians,nh_agency,NHAI,,accidents,14879.0,14879.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Pedestrians,nh_agency,NHAI,,killed,8936.0,8936.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Pedestrians,nh_agency,Other department,,accidents,970.0,970.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Pedestrians,nh_agency,Other department,,killed,404.0,404.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Pedestrians,nh_agency,State PWD,,accidents,3649.0,3649.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Pedestrians,nh_agency,State PWD,,killed,2046.0,2046.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Total,nh_agency,NHAI,,accidents,108240.0,108240.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Total,nh_agency,NHAI,,killed,49675.0,49675.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Total,nh_agency,Other department,,accidents,7600.0,7600.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Total,nh_agency,Other department,,killed,3099.0,3099.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Total,nh_agency,State PWD,,accidents,35118.0,35118.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Total,nh_agency,State PWD,,killed,11998.0,11998.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Trucks/Lorries,nh_agency,NHAI,,accidents,10089.0,10089.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Trucks/Lorries,nh_agency,NHAI,,killed,4150.0,4150.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Trucks/Lorries,nh_agency,Other department,,accidents,544.0,544.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Trucks/Lorries,nh_agency,Other department,,killed,224.0,224.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Trucks/Lorries,nh_agency,State PWD,,accidents,3026.0,3026.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Trucks/Lorries,nh_agency,State PWD,,killed,808.0,808.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Two Wheelers,nh_agency,NHAI,,accidents,47208.0,47208.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Two Wheelers,nh_agency,NHAI,,killed,21991.0,21991.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Two Wheelers,nh_agency,Other department,,accidents,3046.0,3046.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Two Wheelers,nh_agency,Other department,,killed,1328.0,1328.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Two Wheelers,nh_agency,State PWD,,accidents,14586.0,14586.0,0.0,column_total
+Annexure 13B,2024,National Highways,victim_road_user,Two Wheelers,nh_agency,State PWD,,killed,5872.0,5872.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Driving on wrong side,nh_agency,NHAI,,accidents,4768.0,4768.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Driving on wrong side,nh_agency,NHAI,,killed,2281.0,2281.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Driving on wrong side,nh_agency,Other department,,accidents,695.0,695.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Driving on wrong side,nh_agency,Other department,,killed,287.0,287.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Driving on wrong side,nh_agency,State PWD,,accidents,1462.0,1462.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Driving on wrong side,nh_agency,State PWD,,killed,593.0,593.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Drunken driving / alcohol & drugs,nh_agency,NHAI,,accidents,1596.0,1596.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Drunken driving / alcohol & drugs,nh_agency,NHAI,,killed,807.0,807.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Drunken driving / alcohol & drugs,nh_agency,Other department,,accidents,257.0,257.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Drunken driving / alcohol & drugs,nh_agency,Other department,,killed,98.0,98.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Drunken driving / alcohol & drugs,nh_agency,State PWD,,accidents,397.0,397.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Drunken driving / alcohol & drugs,nh_agency,State PWD,,killed,180.0,180.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Jumping red light,nh_agency,NHAI,,accidents,223.0,223.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Jumping red light,nh_agency,NHAI,,killed,78.0,78.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Jumping red light,nh_agency,Other department,,accidents,10.0,10.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Jumping red light,nh_agency,Other department,,killed,4.0,4.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Jumping red light,nh_agency,State PWD,,accidents,54.0,54.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Jumping red light,nh_agency,State PWD,,killed,13.0,13.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Others,nh_agency,NHAI,,accidents,17753.0,17753.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Others,nh_agency,NHAI,,killed,8370.0,8370.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Others,nh_agency,Other department,,accidents,1063.0,1063.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Others,nh_agency,Other department,,killed,521.0,521.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Others,nh_agency,State PWD,,accidents,8006.0,8006.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Others,nh_agency,State PWD,,killed,2536.0,2536.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Over-speeding,nh_agency,NHAI,,accidents,82836.0,82836.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Over-speeding,nh_agency,NHAI,,killed,37622.0,37622.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Over-speeding,nh_agency,Other department,,accidents,5332.0,5332.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Over-speeding,nh_agency,Other department,,killed,2114.0,2114.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Over-speeding,nh_agency,State PWD,,accidents,24935.0,24935.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Over-speeding,nh_agency,State PWD,,killed,8558.0,8558.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Total,nh_agency,NHAI,,accidents,108240.0,108240.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Total,nh_agency,NHAI,,killed,49675.0,49675.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Total,nh_agency,Other department,,accidents,7600.0,7600.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Total,nh_agency,Other department,,killed,3099.0,3099.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Total,nh_agency,State PWD,,accidents,35118.0,35118.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Total,nh_agency,State PWD,,killed,11998.0,11998.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Use of mobile phone,nh_agency,NHAI,,accidents,1064.0,1064.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Use of mobile phone,nh_agency,NHAI,,killed,517.0,517.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Use of mobile phone,nh_agency,Other department,,accidents,243.0,243.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Use of mobile phone,nh_agency,Other department,,killed,75.0,75.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Use of mobile phone,nh_agency,State PWD,,accidents,264.0,264.0,0.0,column_total
+Annexure 13C,2024,National Highways,traffic_violation,Use of mobile phone,nh_agency,State PWD,,killed,118.0,118.0,0.0,column_total
+Annexure 14,2021,State Highways,,,,,,accidents,96382.0,96382.0,0.0,column_total
+Annexure 14,2022,State Highways,,,,,,accidents,106682.0,106682.0,0.0,column_total
+Annexure 14,2023,State Highways,,,,,,accidents,105662.0,105662.0,0.0,column_total
+Annexure 14,2024,State Highways,,,,,,accidents,103538.0,103538.0,0.0,column_total
+Annexure 15,2021,State Highways,,,,,,killed,37963.0,37963.0,0.0,column_total
+Annexure 15,2022,State Highways,,,,,,killed,41012.0,41012.0,0.0,column_total
+Annexure 15,2023,State Highways,,,,,,killed,39439.0,39439.0,0.0,column_total
+Annexure 15,2024,State Highways,,,,,,killed,39277.0,39277.0,0.0,column_total
+Annexure 16,2021,State Highways,,,,,,injured,92583.0,92583.0,0.0,column_total
+Annexure 16,2022,State Highways,,,,,,injured,106485.0,106485.0,0.0,column_total
+Annexure 16,2023,State Highways,,,,,,injured,107120.0,107120.0,0.0,column_total
+Annexure 16,2024,State Highways,,,,,,injured,104370.0,104370.0,0.0,column_total
+Annexure 17,2021,State Highways,,,,,,fatal_accidents,34946.0,34946.0,0.0,column_total
+Annexure 17,2022,State Highways,,,,,,fatal_accidents,37861.0,37861.0,0.0,column_total
+Annexure 17,2023,State Highways,,,,,,fatal_accidents,36595.0,36595.0,0.0,column_total
+Annexure 17,2024,State Highways,,,,,,fatal_accidents,36392.0,36392.0,0.0,column_total
+Annexure 18,2024,State Highways,,,,,,grievous_injured,50005.0,50005.0,0.0,column_total
+Annexure 18,2024,State Highways,,,,,,injured,104370.0,104370.0,0.0,column_total
+Annexure 18,2024,State Highways,,,,,,minor_injured,54365.0,54365.0,0.0,column_total
+Annexure 19,2021,Other roads,,,,,,accidents,187225.0,187225.0,0.0,column_total
+Annexure 19,2021,Other roads,,,,,,fatal_accidents,56264.0,56264.0,0.0,column_total
+Annexure 19,2021,Other roads,,,,,,injured,174100.0,174100.0,0.0,column_total
+Annexure 19,2021,Other roads,,,,,,killed,60002.0,60002.0,0.0,column_total
+Annexure 19,2022,Other roads,,,,,,accidents,202633.0,202633.0,0.0,column_total
+Annexure 19,2022,Other roads,,,,,,fatal_accidents,62349.0,62349.0,0.0,column_total
+Annexure 19,2022,Other roads,,,,,,injured,192529.0,192529.0,0.0,column_total
+Annexure 19,2022,Other roads,,,,,,killed,66441.0,66441.0,0.0,column_total
+Annexure 19,2023,Other roads,,,,,,accidents,224744.0,224744.0,0.0,column_total
+Annexure 19,2023,Other roads,,,,,,fatal_accidents,66447.0,66447.0,0.0,column_total
+Annexure 19,2023,Other roads,,,,,,injured,212674.0,212674.0,0.0,column_total
+Annexure 19,2023,Other roads,,,,,,killed,70339.0,70339.0,0.0,column_total
+Annexure 19,2024,Other roads,,,,,,accidents,233211.0,233211.0,0.0,column_total
+Annexure 19,2024,Other roads,,,,,,fatal_accidents,68943.0,68943.0,0.0,column_total
+Annexure 19,2024,Other roads,,,,,,injured,221203.0,221203.0,0.0,column_total
+Annexure 19,2024,Other roads,,,,,,killed,73126.0,73126.0,0.0,column_total
+Annexure 2,2021,All roads,,,,,,accidents,412432.0,412432.0,0.0,column_total
+Annexure 2,2022,All roads,,,,,,accidents,461312.0,461312.0,0.0,column_total
+Annexure 2,2023,All roads,,,,,,accidents,480583.0,480583.0,0.0,column_total
+Annexure 2,2024,All roads,,,,,,accidents,487707.0,487707.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Fixed object,,,,accidents,16246.0,16246.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Fixed object,,,,grievous_injured,6444.0,6444.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Fixed object,,,,killed,7521.0,7521.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Fixed object,,,,minor_injured,8504.0,8504.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Head on collision,,,,accidents,84429.0,84429.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Head on collision,,,,grievous_injured,40760.0,40760.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Head on collision,,,,killed,28400.0,28400.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Head on collision,,,,minor_injured,51103.0,51103.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Hit and run,,,,accidents,68584.0,68584.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Hit and run,,,,grievous_injured,22659.0,22659.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Hit and run,,,,killed,34030.0,34030.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Hit and run,,,,minor_injured,28858.0,28858.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Hit from back,,,,accidents,113907.0,113907.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Hit from back,,,,grievous_injured,51719.0,51719.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Hit from back,,,,killed,37404.0,37404.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Hit from back,,,,minor_injured,58441.0,58441.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Hit from side,,,,accidents,77112.0,77112.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Hit from side,,,,grievous_injured,38764.0,38764.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Hit from side,,,,killed,21716.0,21716.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Hit from side,,,,minor_injured,39538.0,39538.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Others,,,,accidents,79853.0,79853.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Others,,,,grievous_injured,36821.0,36821.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Others,,,,killed,26282.0,26282.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Others,,,,minor_injured,38261.0,38261.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Run off road,,,,accidents,19082.0,19082.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Run off road,,,,grievous_injured,8055.0,8055.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Run off road,,,,killed,8917.0,8917.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Run off road,,,,minor_injured,11505.0,11505.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Vehicle overturn,,,,accidents,17296.0,17296.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Vehicle overturn,,,,grievous_injured,7823.0,7823.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Vehicle overturn,,,,killed,8419.0,8419.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,Vehicle overturn,,,,minor_injured,11578.0,11578.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,With parked vehicle,,,,accidents,11198.0,11198.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,With parked vehicle,,,,grievous_injured,5200.0,5200.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,With parked vehicle,,,,killed,4486.0,4486.0,0.0,column_total
+Annexure 20,2024,All roads,collision_type,With parked vehicle,,,,minor_injured,5408.0,5408.0,0.0,column_total
+Annexure 21,2024,All roads,road_environment,Institutional area,,,,accidents,32173.0,32173.0,0.0,column_total
+Annexure 21,2024,All roads,road_environment,Institutional area,,,,grievous_injured,15322.0,15322.0,0.0,column_total
+Annexure 21,2024,All roads,road_environment,Institutional area,,,,injured,32117.0,32117.0,0.0,column_total
+Annexure 21,2024,All roads,road_environment,Institutional area,,,,killed,10368.0,10368.0,0.0,column_total
+Annexure 21,2024,All roads,road_environment,Institutional area,,,,minor_injured,16795.0,16795.0,0.0,column_total
+Annexure 21,2024,All roads,road_environment,Market/commercial area,,,,accidents,78362.0,78362.0,0.0,column_total
+Annexure 21,2024,All roads,road_environment,Market/commercial area,,,,grievous_injured,34903.0,34903.0,0.0,column_total
+Annexure 21,2024,All roads,road_environment,Market/commercial area,,,,injured,74948.0,74948.0,0.0,column_total
+Annexure 21,2024,All roads,road_environment,Market/commercial area,,,,killed,23317.0,23317.0,0.0,column_total
+Annexure 21,2024,All roads,road_environment,Market/commercial area,,,,minor_injured,40045.0,40045.0,0.0,column_total
+Annexure 21,2024,All roads,road_environment,Open area,,,,accidents,230328.0,230328.0,0.0,column_total
+Annexure 21,2024,All roads,road_environment,Open area,,,,grievous_injured,100146.0,100146.0,0.0,column_total
+Annexure 21,2024,All roads,road_environment,Open area,,,,injured,222849.0,222849.0,0.0,column_total
+Annexure 21,2024,All roads,road_environment,Open area,,,,killed,97164.0,97164.0,0.0,column_total
+Annexure 21,2024,All roads,road_environment,Open area,,,,minor_injured,122703.0,122703.0,0.0,column_total
+Annexure 21,2024,All roads,road_environment,Others,,,,accidents,56329.0,56329.0,0.0,column_total
+Annexure 21,2024,All roads,road_environment,Others,,,,grievous_injured,26880.0,26880.0,0.0,column_total
+Annexure 21,2024,All roads,road_environment,Others,,,,injured,56343.0,56343.0,0.0,column_total
+Annexure 21,2024,All roads,road_environment,Others,,,,killed,14986.0,14986.0,0.0,column_total
+Annexure 21,2024,All roads,road_environment,Others,,,,minor_injured,29463.0,29463.0,0.0,column_total
+Annexure 21,2024,All roads,road_environment,Residential area,,,,accidents,90515.0,90515.0,0.0,column_total
+Annexure 21,2024,All roads,road_environment,Residential area,,,,grievous_injured,40994.0,40994.0,0.0,column_total
+Annexure 21,2024,All roads,road_environment,Residential area,,,,injured,85184.0,85184.0,0.0,column_total
+Annexure 21,2024,All roads,road_environment,Residential area,,,,killed,31340.0,31340.0,0.0,column_total
+Annexure 21,2024,All roads,road_environment,Residential area,,,,minor_injured,44190.0,44190.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Bridge,,,,accidents,14697.0,14697.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Bridge,,,,grievous_injured,6536.0,6536.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Bridge,,,,injured,14321.0,14321.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Bridge,,,,killed,5982.0,5982.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Bridge,,,,minor_injured,7785.0,7785.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Culvert,,,,accidents,10365.0,10365.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Culvert,,,,grievous_injured,4645.0,4645.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Culvert,,,,injured,9617.0,9617.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Culvert,,,,killed,4111.0,4111.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Culvert,,,,minor_injured,4972.0,4972.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Curved road,,,,accidents,56797.0,56797.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Curved road,,,,grievous_injured,28019.0,28019.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Curved road,,,,injured,58801.0,58801.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Curved road,,,,killed,20703.0,20703.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Curved road,,,,minor_injured,30782.0,30782.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Ongoing road works/under construction,,,,accidents,10774.0,10774.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Ongoing road works/under construction,,,,grievous_injured,5183.0,5183.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Ongoing road works/under construction,,,,injured,9849.0,9849.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Ongoing road works/under construction,,,,killed,5389.0,5389.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Ongoing road works/under construction,,,,minor_injured,4666.0,4666.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Others,,,,accidents,54790.0,54790.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Others,,,,grievous_injured,27113.0,27113.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Others,,,,injured,53642.0,53642.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Others,,,,killed,17510.0,17510.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Others,,,,minor_injured,26529.0,26529.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Pot holes,,,,accidents,5432.0,5432.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Pot holes,,,,grievous_injured,2238.0,2238.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Pot holes,,,,injured,4643.0,4643.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Pot holes,,,,killed,2385.0,2385.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Pot holes,,,,minor_injured,2405.0,2405.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Steep grade,,,,accidents,5148.0,5148.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Steep grade,,,,grievous_injured,2464.0,2464.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Steep grade,,,,injured,5059.0,5059.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Steep grade,,,,killed,2278.0,2278.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Steep grade,,,,minor_injured,2595.0,2595.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Straight road,,,,accidents,329704.0,329704.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Straight road,,,,grievous_injured,142047.0,142047.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Straight road,,,,injured,315509.0,315509.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Straight road,,,,killed,118817.0,118817.0,0.0,column_total
+Annexure 22,2024,All roads,road_feature,Straight road,,,,minor_injured,173462.0,173462.0,0.0,column_total
+Annexure 23,2024,All roads,junction_type,Four arm junction,,,,accidents,19485.0,19485.0,0.0,column_total
+Annexure 23,2024,All roads,junction_type,Four arm junction,,,,grievous_injured,8227.0,8227.0,0.0,column_total
+Annexure 23,2024,All roads,junction_type,Four arm junction,,,,injured,17228.0,17228.0,0.0,column_total
+Annexure 23,2024,All roads,junction_type,Four arm junction,,,,killed,5324.0,5324.0,0.0,column_total
+Annexure 23,2024,All roads,junction_type,Four arm junction,,,,minor_injured,9001.0,9001.0,0.0,column_total
+Annexure 23,2024,All roads,junction_type,Round about junction,,,,accidents,11462.0,11462.0,0.0,column_total
+Annexure 23,2024,All roads,junction_type,Round about junction,,,,grievous_injured,4684.0,4684.0,0.0,column_total
+Annexure 23,2024,All roads,junction_type,Round about junction,,,,injured,10535.0,10535.0,0.0,column_total
+Annexure 23,2024,All roads,junction_type,Round about junction,,,,killed,4252.0,4252.0,0.0,column_total
+Annexure 23,2024,All roads,junction_type,Round about junction,,,,minor_injured,5851.0,5851.0,0.0,column_total
+Annexure 23,2024,All roads,junction_type,Staggered junction,,,,accidents,13175.0,13175.0,0.0,column_total
+Annexure 23,2024,All roads,junction_type,Staggered junction,,,,grievous_injured,4967.0,4967.0,0.0,column_total
+Annexure 23,2024,All roads,junction_type,Staggered junction,,,,injured,11535.0,11535.0,0.0,column_total
+Annexure 23,2024,All roads,junction_type,Staggered junction,,,,killed,4970.0,4970.0,0.0,column_total
+Annexure 23,2024,All roads,junction_type,Staggered junction,,,,minor_injured,6568.0,6568.0,0.0,column_total
+Annexure 23,2024,All roads,junction_type,T-junction,,,,accidents,39115.0,39115.0,0.0,column_total
+Annexure 23,2024,All roads,junction_type,T-junction,,,,grievous_injured,16776.0,16776.0,0.0,column_total
+Annexure 23,2024,All roads,junction_type,T-junction,,,,injured,37809.0,37809.0,0.0,column_total
+Annexure 23,2024,All roads,junction_type,T-junction,,,,killed,11138.0,11138.0,0.0,column_total
+Annexure 23,2024,All roads,junction_type,T-junction,,,,minor_injured,21033.0,21033.0,0.0,column_total
+Annexure 23,2024,All roads,junction_type,Y-junction,,,,accidents,14795.0,14795.0,0.0,column_total
+Annexure 23,2024,All roads,junction_type,Y-junction,,,,grievous_injured,6498.0,6498.0,0.0,column_total
+Annexure 23,2024,All roads,junction_type,Y-junction,,,,injured,13252.0,13252.0,0.0,column_total
+Annexure 23,2024,All roads,junction_type,Y-junction,,,,killed,5028.0,5028.0,0.0,column_total
+Annexure 23,2024,All roads,junction_type,Y-junction,,,,minor_injured,6754.0,6754.0,0.0,column_total
+Annexure 24,2024,All roads,traffic_control,Flashing signal/blinker,,,,accidents,6174.0,6174.0,0.0,column_total
+Annexure 24,2024,All roads,traffic_control,Flashing signal/blinker,,,,grievous_injured,2623.0,2623.0,0.0,column_total
+Annexure 24,2024,All roads,traffic_control,Flashing signal/blinker,,,,injured,5867.0,5867.0,0.0,column_total
+Annexure 24,2024,All roads,traffic_control,Flashing signal/blinker,,,,killed,2095.0,2095.0,0.0,column_total
+Annexure 24,2024,All roads,traffic_control,Flashing signal/blinker,,,,minor_injured,3244.0,3244.0,0.0,column_total
+Annexure 24,2024,All roads,traffic_control,Police controlled,,,,accidents,8182.0,8182.0,0.0,column_total
+Annexure 24,2024,All roads,traffic_control,Police controlled,,,,grievous_injured,3855.0,3855.0,0.0,column_total
+Annexure 24,2024,All roads,traffic_control,Police controlled,,,,injured,7380.0,7380.0,0.0,column_total
+Annexure 24,2024,All roads,traffic_control,Police controlled,,,,killed,2087.0,2087.0,0.0,column_total
+Annexure 24,2024,All roads,traffic_control,Police controlled,,,,minor_injured,3525.0,3525.0,0.0,column_total
+Annexure 24,2024,All roads,traffic_control,Stop sign,,,,accidents,5094.0,5094.0,0.0,column_total
+Annexure 24,2024,All roads,traffic_control,Stop sign,,,,grievous_injured,2123.0,2123.0,0.0,column_total
+Annexure 24,2024,All roads,traffic_control,Stop sign,,,,injured,4479.0,4479.0,0.0,column_total
+Annexure 24,2024,All roads,traffic_control,Stop sign,,,,killed,1812.0,1812.0,0.0,column_total
+Annexure 24,2024,All roads,traffic_control,Stop sign,,,,minor_injured,2356.0,2356.0,0.0,column_total
+Annexure 24,2024,All roads,traffic_control,Traffic light signal,,,,accidents,10759.0,10759.0,0.0,column_total
+Annexure 24,2024,All roads,traffic_control,Traffic light signal,,,,grievous_injured,4756.0,4756.0,0.0,column_total
+Annexure 24,2024,All roads,traffic_control,Traffic light signal,,,,injured,9857.0,9857.0,0.0,column_total
+Annexure 24,2024,All roads,traffic_control,Traffic light signal,,,,killed,2298.0,2298.0,0.0,column_total
+Annexure 24,2024,All roads,traffic_control,Traffic light signal,,,,minor_injured,5101.0,5101.0,0.0,column_total
+Annexure 24,2024,All roads,traffic_control,Uncontrolled,,,,accidents,67823.0,67823.0,0.0,column_total
+Annexure 24,2024,All roads,traffic_control,Uncontrolled,,,,grievous_injured,27795.0,27795.0,0.0,column_total
+Annexure 24,2024,All roads,traffic_control,Uncontrolled,,,,injured,62776.0,62776.0,0.0,column_total
+Annexure 24,2024,All roads,traffic_control,Uncontrolled,,,,killed,22420.0,22420.0,0.0,column_total
+Annexure 24,2024,All roads,traffic_control,Uncontrolled,,,,minor_injured,34981.0,34981.0,0.0,column_total
+Annexure 25,2024,All roads,weather,Foggy & misty,,,,accidents,33955.0,33955.0,0.0,column_total
+Annexure 25,2024,All roads,weather,Foggy & misty,,,,grievous_injured,16019.0,16019.0,0.0,column_total
+Annexure 25,2024,All roads,weather,Foggy & misty,,,,injured,29827.0,29827.0,0.0,column_total
+Annexure 25,2024,All roads,weather,Foggy & misty,,,,killed,15115.0,15115.0,0.0,column_total
+Annexure 25,2024,All roads,weather,Foggy & misty,,,,minor_injured,13808.0,13808.0,0.0,column_total
+Annexure 25,2024,All roads,weather,Hail/sleet,,,,accidents,4310.0,4310.0,0.0,column_total
+Annexure 25,2024,All roads,weather,Hail/sleet,,,,grievous_injured,2038.0,2038.0,0.0,column_total
+Annexure 25,2024,All roads,weather,Hail/sleet,,,,injured,3835.0,3835.0,0.0,column_total
+Annexure 25,2024,All roads,weather,Hail/sleet,,,,killed,1919.0,1919.0,0.0,column_total
+Annexure 25,2024,All roads,weather,Hail/sleet,,,,minor_injured,1797.0,1797.0,0.0,column_total
+Annexure 25,2024,All roads,weather,Others,,,,accidents,41771.0,41771.0,0.0,column_total
+Annexure 25,2024,All roads,weather,Others,,,,grievous_injured,15416.0,15416.0,0.0,column_total
+Annexure 25,2024,All roads,weather,Others,,,,injured,36693.0,36693.0,0.0,column_total
+Annexure 25,2024,All roads,weather,Others,,,,killed,18963.0,18963.0,0.0,column_total
+Annexure 25,2024,All roads,weather,Others,,,,minor_injured,21277.0,21277.0,0.0,column_total
+Annexure 25,2024,All roads,weather,Rainy,,,,accidents,35284.0,35284.0,0.0,column_total
+Annexure 25,2024,All roads,weather,Rainy,,,,grievous_injured,17787.0,17787.0,0.0,column_total
+Annexure 25,2024,All roads,weather,Rainy,,,,injured,35540.0,35540.0,0.0,column_total
+Annexure 25,2024,All roads,weather,Rainy,,,,killed,12665.0,12665.0,0.0,column_total
+Annexure 25,2024,All roads,weather,Rainy,,,,minor_injured,17753.0,17753.0,0.0,column_total
+Annexure 25,2024,All roads,weather,Sunny/clear,,,,accidents,372387.0,372387.0,0.0,column_total
+Annexure 25,2024,All roads,weather,Sunny/clear,,,,grievous_injured,166985.0,166985.0,0.0,column_total
+Annexure 25,2024,All roads,weather,Sunny/clear,,,,injured,365546.0,365546.0,0.0,column_total
+Annexure 25,2024,All roads,weather,Sunny/clear,,,,killed,128513.0,128513.0,0.0,column_total
+Annexure 25,2024,All roads,weather,Sunny/clear,,,,minor_injured,198561.0,198561.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Auto Rickshaws,,,,accidents,18379.0,18379.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Auto Rickshaws,,,,grievous_injured,10090.0,10090.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Auto Rickshaws,,,,killed,5659.0,5659.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Auto Rickshaws,,,,minor_injured,13611.0,13611.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Bicycles,,,,accidents,11034.0,11034.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Bicycles,,,,grievous_injured,4976.0,4976.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Bicycles,,,,killed,4161.0,4161.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Bicycles,,,,minor_injured,3396.0,3396.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Buses,,,,accidents,12334.0,12334.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Buses,,,,grievous_injured,7782.0,7782.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Buses,,,,killed,3855.0,3855.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Buses,,,,minor_injured,12895.0,12895.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,"Cars, Taxis, Vans & LMV",,,,accidents,67988.0,67988.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,"Cars, Taxis, Vans & LMV",,,,grievous_injured,27962.0,27962.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,"Cars, Taxis, Vans & LMV",,,,killed,21988.0,21988.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,"Cars, Taxis, Vans & LMV",,,,minor_injured,41865.0,41865.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Other Non-Motorised Vehicles (incl. E-rickshaw),,,,accidents,4003.0,4003.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Other Non-Motorised Vehicles (incl. E-rickshaw),,,,grievous_injured,1948.0,1948.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Other Non-Motorised Vehicles (incl. E-rickshaw),,,,killed,1629.0,1629.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Other Non-Motorised Vehicles (incl. E-rickshaw),,,,minor_injured,1869.0,1869.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Others,,,,accidents,24251.0,24251.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Others,,,,grievous_injured,10483.0,10483.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Others,,,,killed,11890.0,11890.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Others,,,,minor_injured,14244.0,14244.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Pedestrian,,,,accidents,94780.0,94780.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Pedestrian,,,,grievous_injured,37330.0,37330.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Pedestrian,,,,killed,36526.0,36526.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Pedestrian,,,,minor_injured,32770.0,32770.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Total,,,,accidents,487707.0,487707.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Total,,,,grievous_injured,218245.0,218245.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Total,,,,killed,177175.0,177175.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Total,,,,minor_injured,253196.0,253196.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Trucks/Lorries,,,,accidents,23778.0,23778.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Trucks/Lorries,,,,grievous_injured,8746.0,8746.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Trucks/Lorries,,,,killed,9687.0,9687.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Trucks/Lorries,,,,minor_injured,10690.0,10690.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Two Wheelers,,,,accidents,231160.0,231160.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Two Wheelers,,,,grievous_injured,108928.0,108928.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Two Wheelers,,,,killed,81780.0,81780.0,0.0,column_total
+Annexure 26,2024,All roads,impacting_vehicle,Two Wheelers,,,,minor_injured,121856.0,121856.0,0.0,column_total
+Annexure 27,2024,All roads,vehicle_age,10-15 years,,,,accidents,57454.0,57454.0,0.0,column_total
+Annexure 27,2024,All roads,vehicle_age,10-15 years,,,,grievous_injured,27725.0,27725.0,0.0,column_total
+Annexure 27,2024,All roads,vehicle_age,10-15 years,,,,injured,57730.0,57730.0,0.0,column_total
+Annexure 27,2024,All roads,vehicle_age,10-15 years,,,,killed,20588.0,20588.0,0.0,column_total
+Annexure 27,2024,All roads,vehicle_age,10-15 years,,,,minor_injured,30005.0,30005.0,0.0,column_total
+Annexure 27,2024,All roads,vehicle_age,5-10 years,,,,accidents,134770.0,134770.0,0.0,column_total
+Annexure 27,2024,All roads,vehicle_age,5-10 years,,,,grievous_injured,62376.0,62376.0,0.0,column_total
+Annexure 27,2024,All roads,vehicle_age,5-10 years,,,,injured,135231.0,135231.0,0.0,column_total
+Annexure 27,2024,All roads,vehicle_age,5-10 years,,,,killed,47660.0,47660.0,0.0,column_total
+Annexure 27,2024,All roads,vehicle_age,5-10 years,,,,minor_injured,72855.0,72855.0,0.0,column_total
+Annexure 27,2024,All roads,vehicle_age,Age not known,,,,accidents,100955.0,100955.0,0.0,column_total
+Annexure 27,2024,All roads,vehicle_age,Age not known,,,,grievous_injured,41327.0,41327.0,0.0,column_total
+Annexure 27,2024,All roads,vehicle_age,Age not known,,,,injured,89788.0,89788.0,0.0,column_total
+Annexure 27,2024,All roads,vehicle_age,Age not known,,,,killed,35681.0,35681.0,0.0,column_total
+Annexure 27,2024,All roads,vehicle_age,Age not known,,,,minor_injured,48461.0,48461.0,0.0,column_total
+Annexure 27,2024,All roads,vehicle_age,Less than 5 years,,,,accidents,142767.0,142767.0,0.0,column_total
+Annexure 27,2024,All roads,vehicle_age,Less than 5 years,,,,grievous_injured,64789.0,64789.0,0.0,column_total
+Annexure 27,2024,All roads,vehicle_age,Less than 5 years,,,,injured,140889.0,140889.0,0.0,column_total
+Annexure 27,2024,All roads,vehicle_age,Less than 5 years,,,,killed,51745.0,51745.0,0.0,column_total
+Annexure 27,2024,All roads,vehicle_age,Less than 5 years,,,,minor_injured,76100.0,76100.0,0.0,column_total
+Annexure 27,2024,All roads,vehicle_age,More than 15 years,,,,accidents,51761.0,51761.0,0.0,column_total
+Annexure 27,2024,All roads,vehicle_age,More than 15 years,,,,grievous_injured,22028.0,22028.0,0.0,column_total
+Annexure 27,2024,All roads,vehicle_age,More than 15 years,,,,injured,47803.0,47803.0,0.0,column_total
+Annexure 27,2024,All roads,vehicle_age,More than 15 years,,,,killed,21501.0,21501.0,0.0,column_total
+Annexure 27,2024,All roads,vehicle_age,More than 15 years,,,,minor_injured,25775.0,25775.0,0.0,column_total
+Annexure 28,2024,All roads,load_condition,Empty,,,,accidents,76028.0,76028.0,0.0,column_total
+Annexure 28,2024,All roads,load_condition,Empty,,,,grievous_injured,33218.0,33218.0,0.0,column_total
+Annexure 28,2024,All roads,load_condition,Empty,,,,killed,30248.0,30248.0,0.0,column_total
+Annexure 28,2024,All roads,load_condition,Empty,,,,minor_injured,34662.0,34662.0,0.0,column_total
+Annexure 28,2024,All roads,load_condition,Normally loaded,,,,accidents,291395.0,291395.0,0.0,column_total
+Annexure 28,2024,All roads,load_condition,Normally loaded,,,,grievous_injured,137933.0,137933.0,0.0,column_total
+Annexure 28,2024,All roads,load_condition,Normally loaded,,,,killed,97027.0,97027.0,0.0,column_total
+Annexure 28,2024,All roads,load_condition,Normally loaded,,,,minor_injured,159042.0,159042.0,0.0,column_total
+Annexure 28,2024,All roads,load_condition,Not known,,,,accidents,95869.0,95869.0,0.0,column_total
+Annexure 28,2024,All roads,load_condition,Not known,,,,grievous_injured,35014.0,35014.0,0.0,column_total
+Annexure 28,2024,All roads,load_condition,Not known,,,,killed,39083.0,39083.0,0.0,column_total
+Annexure 28,2024,All roads,load_condition,Not known,,,,minor_injured,45498.0,45498.0,0.0,column_total
+Annexure 28,2024,All roads,load_condition,Overloaded/hanging,,,,accidents,24415.0,24415.0,0.0,column_total
+Annexure 28,2024,All roads,load_condition,Overloaded/hanging,,,,grievous_injured,12080.0,12080.0,0.0,column_total
+Annexure 28,2024,All roads,load_condition,Overloaded/hanging,,,,killed,10817.0,10817.0,0.0,column_total
+Annexure 28,2024,All roads,load_condition,Overloaded/hanging,,,,minor_injured,13994.0,13994.0,0.0,column_total
+Annexure 28,2024,All roads,load_condition,Total,,,,accidents,487707.0,487707.0,0.0,column_total
+Annexure 28,2024,All roads,load_condition,Total,,,,grievous_injured,218245.0,218245.0,0.0,column_total
+Annexure 28,2024,All roads,load_condition,Total,,,,killed,177175.0,177175.0,0.0,column_total
+Annexure 28,2024,All roads,load_condition,Total,,,,minor_injured,253196.0,253196.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,Auto Rickshaws,sex,Female,,killed,1185.0,1185.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,Auto Rickshaws,sex,Male,,killed,4474.0,4474.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,Auto Rickshaws,sex,Total,,killed,5659.0,5659.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,Bicycles,sex,Female,,killed,380.0,380.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,Bicycles,sex,Male,,killed,3781.0,3781.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,Bicycles,sex,Total,,killed,4161.0,4161.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,Buses,sex,Female,,killed,820.0,820.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,Buses,sex,Male,,killed,3035.0,3035.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,Buses,sex,Total,,killed,3855.0,3855.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,"Cars, Taxis, Vans & LMV",sex,Female,,killed,3754.0,3754.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,"Cars, Taxis, Vans & LMV",sex,Male,,killed,18234.0,18234.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,"Cars, Taxis, Vans & LMV",sex,Total,,killed,21988.0,21988.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,Other Non-Motorised Vehicles (incl. E-rickshaw),sex,Female,,killed,234.0,234.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,Other Non-Motorised Vehicles (incl. E-rickshaw),sex,Male,,killed,1395.0,1395.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,Other Non-Motorised Vehicles (incl. E-rickshaw),sex,Total,,killed,1629.0,1629.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,Others,sex,Female,,killed,1583.0,1583.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,Others,sex,Male,,killed,10307.0,10307.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,Others,sex,Total,,killed,11890.0,11890.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,Pedestrians,sex,Female,,killed,7471.0,7471.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,Pedestrians,sex,Male,,killed,29055.0,29055.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,Pedestrians,sex,Total,,killed,36526.0,36526.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,Trucks/Lorries,sex,Female,,killed,683.0,683.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,Trucks/Lorries,sex,Male,,killed,9004.0,9004.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,Trucks/Lorries,sex,Total,,killed,9687.0,9687.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,Two Wheelers,sex,Female,,killed,9115.0,9115.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,Two Wheelers,sex,Male,,killed,72665.0,72665.0,0.0,column_total
+Annexure 29,2024,All roads,victim_road_user,Two Wheelers,sex,Total,,killed,81780.0,81780.0,0.0,column_total
+Annexure 29a,2024,All roads,victim_road_user,Pedestrians,impacting_vehicle,Auto Rickshaws,,killed,1256.0,1256.0,0.0,column_total
+Annexure 29a,2024,All roads,victim_road_user,Pedestrians,impacting_vehicle,Bicycles,,killed,76.0,76.0,0.0,column_total
+Annexure 29a,2024,All roads,victim_road_user,Pedestrians,impacting_vehicle,Buses,,killed,2257.0,2257.0,0.0,column_total
+Annexure 29a,2024,All roads,victim_road_user,Pedestrians,impacting_vehicle,"Cars, Taxis, Vans & LMV",,killed,9302.0,9302.0,0.0,column_total
+Annexure 29a,2024,All roads,victim_road_user,Pedestrians,impacting_vehicle,Other Non-Motorised Vehicles (incl. E-rickshaw),,killed,235.0,235.0,0.0,column_total
+Annexure 29a,2024,All roads,victim_road_user,Pedestrians,impacting_vehicle,Others,,killed,7857.0,7857.0,0.0,column_total
+Annexure 29a,2024,All roads,victim_road_user,Pedestrians,impacting_vehicle,Total,,killed,36526.0,36526.0,0.0,column_total
+Annexure 29a,2024,All roads,victim_road_user,Pedestrians,impacting_vehicle,Trucks/Lorries,,killed,5165.0,5165.0,0.0,column_total
+Annexure 29a,2024,All roads,victim_road_user,Pedestrians,impacting_vehicle,Two Wheelers,,killed,10378.0,10378.0,0.0,column_total
+Annexure 29b,2024,All roads,victim_road_user,Bicycles,impacting_vehicle,Auto Rickshaws,,killed,248.0,248.0,0.0,column_total
+Annexure 29b,2024,All roads,victim_road_user,Bicycles,impacting_vehicle,Bicycles,,killed,43.0,43.0,0.0,column_total
+Annexure 29b,2024,All roads,victim_road_user,Bicycles,impacting_vehicle,Buses,,killed,333.0,333.0,0.0,column_total
+Annexure 29b,2024,All roads,victim_road_user,Bicycles,impacting_vehicle,"Cars, Taxis, Vans & LMV",,killed,1039.0,1039.0,0.0,column_total
+Annexure 29b,2024,All roads,victim_road_user,Bicycles,impacting_vehicle,Other Non-Motorised Vehicles (incl. E-rickshaw),,killed,80.0,80.0,0.0,column_total
+Annexure 29b,2024,All roads,victim_road_user,Bicycles,impacting_vehicle,Others,,killed,563.0,563.0,0.0,column_total
+Annexure 29b,2024,All roads,victim_road_user,Bicycles,impacting_vehicle,Total,,killed,4161.0,4161.0,0.0,column_total
+Annexure 29b,2024,All roads,victim_road_user,Bicycles,impacting_vehicle,Trucks/Lorries,,killed,718.0,718.0,0.0,column_total
+Annexure 29b,2024,All roads,victim_road_user,Bicycles,impacting_vehicle,Two Wheelers,,killed,1137.0,1137.0,0.0,column_total
+Annexure 29c,2024,All roads,victim_road_user,Two Wheelers,impacting_vehicle,Auto Rickshaws,,killed,2620.0,2620.0,0.0,column_total
+Annexure 29c,2024,All roads,victim_road_user,Two Wheelers,impacting_vehicle,Bicycles,,killed,247.0,247.0,0.0,column_total
+Annexure 29c,2024,All roads,victim_road_user,Two Wheelers,impacting_vehicle,Buses,,killed,4485.0,4485.0,0.0,column_total
+Annexure 29c,2024,All roads,victim_road_user,Two Wheelers,impacting_vehicle,"Cars, Taxis, Vans & LMV",,killed,18682.0,18682.0,0.0,column_total
+Annexure 29c,2024,All roads,victim_road_user,Two Wheelers,impacting_vehicle,Other Non-Motorised Vehicles (incl. E-rickshaw),,killed,495.0,495.0,0.0,column_total
+Annexure 29c,2024,All roads,victim_road_user,Two Wheelers,impacting_vehicle,Others,,killed,10673.0,10673.0,0.0,column_total
+Annexure 29c,2024,All roads,victim_road_user,Two Wheelers,impacting_vehicle,Total,,killed,81780.0,81780.0,0.0,column_total
+Annexure 29c,2024,All roads,victim_road_user,Two Wheelers,impacting_vehicle,Trucks/Lorries,,killed,14017.0,14017.0,0.0,column_total
+Annexure 29c,2024,All roads,victim_road_user,Two Wheelers,impacting_vehicle,Two Wheelers,,killed,30561.0,30561.0,0.0,column_total
+Annexure 29d,2024,All roads,victim_road_user,Auto Rickshaws,impacting_vehicle,Auto Rickshaws,,killed,1196.0,1196.0,0.0,column_total
+Annexure 29d,2024,All roads,victim_road_user,Auto Rickshaws,impacting_vehicle,Bicycles,,killed,39.0,39.0,0.0,column_total
+Annexure 29d,2024,All roads,victim_road_user,Auto Rickshaws,impacting_vehicle,Buses,,killed,508.0,508.0,0.0,column_total
+Annexure 29d,2024,All roads,victim_road_user,Auto Rickshaws,impacting_vehicle,"Cars, Taxis, Vans & LMV",,killed,1461.0,1461.0,0.0,column_total
+Annexure 29d,2024,All roads,victim_road_user,Auto Rickshaws,impacting_vehicle,Other Non-Motorised Vehicles (incl. E-rickshaw),,killed,94.0,94.0,0.0,column_total
+Annexure 29d,2024,All roads,victim_road_user,Auto Rickshaws,impacting_vehicle,Others,,killed,608.0,608.0,0.0,column_total
+Annexure 29d,2024,All roads,victim_road_user,Auto Rickshaws,impacting_vehicle,Total,,killed,5659.0,5659.0,0.0,column_total
+Annexure 29d,2024,All roads,victim_road_user,Auto Rickshaws,impacting_vehicle,Trucks/Lorries,,killed,1151.0,1151.0,0.0,column_total
+Annexure 29d,2024,All roads,victim_road_user,Auto Rickshaws,impacting_vehicle,Two Wheelers,,killed,602.0,602.0,0.0,column_total
+Annexure 29e,2024,All roads,victim_road_user,"Cars, Taxis, Vans & LMV",impacting_vehicle,Auto Rickshaws,,killed,645.0,645.0,0.0,column_total
+Annexure 29e,2024,All roads,victim_road_user,"Cars, Taxis, Vans & LMV",impacting_vehicle,Bicycles,,killed,147.0,147.0,0.0,column_total
+Annexure 29e,2024,All roads,victim_road_user,"Cars, Taxis, Vans & LMV",impacting_vehicle,Buses,,killed,1570.0,1570.0,0.0,column_total
+Annexure 29e,2024,All roads,victim_road_user,"Cars, Taxis, Vans & LMV",impacting_vehicle,"Cars, Taxis, Vans & LMV",,killed,8705.0,8705.0,0.0,column_total
+Annexure 29e,2024,All roads,victim_road_user,"Cars, Taxis, Vans & LMV",impacting_vehicle,Other Non-Motorised Vehicles (incl. E-rickshaw),,killed,212.0,212.0,0.0,column_total
+Annexure 29e,2024,All roads,victim_road_user,"Cars, Taxis, Vans & LMV",impacting_vehicle,Others,,killed,2125.0,2125.0,0.0,column_total
+Annexure 29e,2024,All roads,victim_road_user,"Cars, Taxis, Vans & LMV",impacting_vehicle,Total,,killed,21988.0,21988.0,0.0,column_total
+Annexure 29e,2024,All roads,victim_road_user,"Cars, Taxis, Vans & LMV",impacting_vehicle,Trucks/Lorries,,killed,5240.0,5240.0,0.0,column_total
+Annexure 29e,2024,All roads,victim_road_user,"Cars, Taxis, Vans & LMV",impacting_vehicle,Two Wheelers,,killed,3344.0,3344.0,0.0,column_total
+Annexure 29f,2024,All roads,victim_road_user,Trucks/Lorries,impacting_vehicle,Auto Rickshaws,,killed,293.0,293.0,0.0,column_total
+Annexure 29f,2024,All roads,victim_road_user,Trucks/Lorries,impacting_vehicle,Bicycles,,killed,85.0,85.0,0.0,column_total
+Annexure 29f,2024,All roads,victim_road_user,Trucks/Lorries,impacting_vehicle,Buses,,killed,666.0,666.0,0.0,column_total
+Annexure 29f,2024,All roads,victim_road_user,Trucks/Lorries,impacting_vehicle,"Cars, Taxis, Vans & LMV",,killed,1563.0,1563.0,0.0,column_total
+Annexure 29f,2024,All roads,victim_road_user,Trucks/Lorries,impacting_vehicle,Other Non-Motorised Vehicles (incl. E-rickshaw),,killed,117.0,117.0,0.0,column_total
+Annexure 29f,2024,All roads,victim_road_user,Trucks/Lorries,impacting_vehicle,Others,,killed,1400.0,1400.0,0.0,column_total
+Annexure 29f,2024,All roads,victim_road_user,Trucks/Lorries,impacting_vehicle,Total,,killed,9687.0,9687.0,0.0,column_total
+Annexure 29f,2024,All roads,victim_road_user,Trucks/Lorries,impacting_vehicle,Trucks/Lorries,,killed,3717.0,3717.0,0.0,column_total
+Annexure 29f,2024,All roads,victim_road_user,Trucks/Lorries,impacting_vehicle,Two Wheelers,,killed,1846.0,1846.0,0.0,column_total
+Annexure 29g,2024,All roads,victim_road_user,Buses,impacting_vehicle,Auto Rickshaws,,killed,147.0,147.0,0.0,column_total
+Annexure 29g,2024,All roads,victim_road_user,Buses,impacting_vehicle,Bicycles,,killed,59.0,59.0,0.0,column_total
+Annexure 29g,2024,All roads,victim_road_user,Buses,impacting_vehicle,Buses,,killed,958.0,958.0,0.0,column_total
+Annexure 29g,2024,All roads,victim_road_user,Buses,impacting_vehicle,"Cars, Taxis, Vans & LMV",,killed,564.0,564.0,0.0,column_total
+Annexure 29g,2024,All roads,victim_road_user,Buses,impacting_vehicle,Other Non-Motorised Vehicles (incl. E-rickshaw),,killed,86.0,86.0,0.0,column_total
+Annexure 29g,2024,All roads,victim_road_user,Buses,impacting_vehicle,Others,,killed,509.0,509.0,0.0,column_total
+Annexure 29g,2024,All roads,victim_road_user,Buses,impacting_vehicle,Total,,killed,3855.0,3855.0,0.0,column_total
+Annexure 29g,2024,All roads,victim_road_user,Buses,impacting_vehicle,Trucks/Lorries,,killed,792.0,792.0,0.0,column_total
+Annexure 29g,2024,All roads,victim_road_user,Buses,impacting_vehicle,Two Wheelers,,killed,740.0,740.0,0.0,column_total
+Annexure 29h,2024,All roads,victim_road_user,Other Non-Motorised Vehicles (incl. E-rickshaw),impacting_vehicle,Auto Rickshaws,,killed,157.0,157.0,0.0,column_total
+Annexure 29h,2024,All roads,victim_road_user,Other Non-Motorised Vehicles (incl. E-rickshaw),impacting_vehicle,Bicycles,,killed,33.0,33.0,0.0,column_total
+Annexure 29h,2024,All roads,victim_road_user,Other Non-Motorised Vehicles (incl. E-rickshaw),impacting_vehicle,Buses,,killed,171.0,171.0,0.0,column_total
+Annexure 29h,2024,All roads,victim_road_user,Other Non-Motorised Vehicles (incl. E-rickshaw),impacting_vehicle,"Cars, Taxis, Vans & LMV",,killed,374.0,374.0,0.0,column_total
+Annexure 29h,2024,All roads,victim_road_user,Other Non-Motorised Vehicles (incl. E-rickshaw),impacting_vehicle,Other Non-Motorised Vehicles (incl. E-rickshaw),,killed,138.0,138.0,0.0,column_total
+Annexure 29h,2024,All roads,victim_road_user,Other Non-Motorised Vehicles (incl. E-rickshaw),impacting_vehicle,Others,,killed,207.0,207.0,0.0,column_total
+Annexure 29h,2024,All roads,victim_road_user,Other Non-Motorised Vehicles (incl. E-rickshaw),impacting_vehicle,Total,,killed,1629.0,1629.0,0.0,column_total
+Annexure 29h,2024,All roads,victim_road_user,Other Non-Motorised Vehicles (incl. E-rickshaw),impacting_vehicle,Trucks/Lorries,,killed,251.0,251.0,0.0,column_total
+Annexure 29h,2024,All roads,victim_road_user,Other Non-Motorised Vehicles (incl. E-rickshaw),impacting_vehicle,Two Wheelers,,killed,298.0,298.0,0.0,column_total
+Annexure 29i,2024,All roads,victim_road_user,Others,impacting_vehicle,Auto Rickshaws,,killed,406.0,406.0,0.0,column_total
+Annexure 29i,2024,All roads,victim_road_user,Others,impacting_vehicle,Bicycles,,killed,99.0,99.0,0.0,column_total
+Annexure 29i,2024,All roads,victim_road_user,Others,impacting_vehicle,Buses,,killed,526.0,526.0,0.0,column_total
+Annexure 29i,2024,All roads,victim_road_user,Others,impacting_vehicle,"Cars, Taxis, Vans & LMV",,killed,2072.0,2072.0,0.0,column_total
+Annexure 29i,2024,All roads,victim_road_user,Others,impacting_vehicle,Other Non-Motorised Vehicles (incl. E-rickshaw),,killed,199.0,199.0,0.0,column_total
+Annexure 29i,2024,All roads,victim_road_user,Others,impacting_vehicle,Others,,killed,3645.0,3645.0,0.0,column_total
+Annexure 29i,2024,All roads,victim_road_user,Others,impacting_vehicle,Total,,killed,11890.0,11890.0,0.0,column_total
+Annexure 29i,2024,All roads,victim_road_user,Others,impacting_vehicle,Trucks/Lorries,,killed,1311.0,1311.0,0.0,column_total
+Annexure 29i,2024,All roads,victim_road_user,Others,impacting_vehicle,Two Wheelers,,killed,3632.0,3632.0,0.0,column_total
+Annexure 3,2021,All roads,,,,,,killed,153972.0,153972.0,0.0,column_total
+Annexure 3,2022,All roads,,,,,,killed,168491.0,168491.0,0.0,column_total
+Annexure 3,2023,All roads,,,,,,killed,172890.0,172890.0,0.0,column_total
+Annexure 3,2024,All roads,,,,,,killed,177175.0,177175.0,0.0,column_total
+Annexure 30,2024,All roads,age_group,18-25,sex,Female,All victims,killed,3846.0,3846.0,0.0,column_total
+Annexure 30,2024,All roads,age_group,18-25,sex,Male,All victims,killed,30308.0,30308.0,0.0,column_total
+Annexure 30,2024,All roads,age_group,25-35,sex,Female,All victims,killed,5505.0,5505.0,0.0,column_total
+Annexure 30,2024,All roads,age_group,25-35,sex,Male,All victims,killed,39076.0,39076.0,0.0,column_total
+Annexure 30,2024,All roads,age_group,35-45,sex,Female,All victims,killed,5240.0,5240.0,0.0,column_total
+Annexure 30,2024,All roads,age_group,35-45,sex,Male,All victims,killed,33051.0,33051.0,0.0,column_total
+Annexure 30,2024,All roads,age_group,45-60,sex,Female,All victims,killed,4868.0,4868.0,0.0,column_total
+Annexure 30,2024,All roads,age_group,45-60,sex,Male,All victims,killed,25692.0,25692.0,0.0,column_total
+Annexure 30,2024,All roads,age_group,60+,sex,Female,All victims,killed,2995.0,2995.0,0.0,column_total
+Annexure 30,2024,All roads,age_group,60+,sex,Male,All victims,killed,11772.0,11772.0,0.0,column_total
+Annexure 30,2024,All roads,age_group,<18,sex,Female,All victims,killed,2023.0,2023.0,0.0,column_total
+Annexure 30,2024,All roads,age_group,<18,sex,Male,All victims,killed,8094.0,8094.0,0.0,column_total
+Annexure 30,2024,All roads,age_group,Age not known,sex,Female,All victims,killed,748.0,748.0,0.0,column_total
+Annexure 30,2024,All roads,age_group,Age not known,sex,Male,All victims,killed,3957.0,3957.0,0.0,column_total
+Annexure 30,2024,All roads,age_group,Total,sex,Female,All victims,killed,25225.0,25225.0,0.0,column_total
+Annexure 30,2024,All roads,age_group,Total,sex,Male,All victims,killed,151950.0,151950.0,0.0,column_total
+Annexure 31,2024,All roads,age_group,18-25,sex,Female,Drivers,killed,686.0,686.0,0.0,column_total
+Annexure 31,2024,All roads,age_group,18-25,sex,Male,Drivers,killed,18188.0,18188.0,0.0,column_total
+Annexure 31,2024,All roads,age_group,25-35,sex,Female,Drivers,killed,812.0,812.0,0.0,column_total
+Annexure 31,2024,All roads,age_group,25-35,sex,Male,Drivers,killed,22457.0,22457.0,0.0,column_total
+Annexure 31,2024,All roads,age_group,35-45,sex,Female,Drivers,killed,615.0,615.0,0.0,column_total
+Annexure 31,2024,All roads,age_group,35-45,sex,Male,Drivers,killed,17614.0,17614.0,0.0,column_total
+Annexure 31,2024,All roads,age_group,45-60,sex,Female,Drivers,killed,331.0,331.0,0.0,column_total
+Annexure 31,2024,All roads,age_group,45-60,sex,Male,Drivers,killed,12478.0,12478.0,0.0,column_total
+Annexure 31,2024,All roads,age_group,60+,sex,Female,Drivers,killed,117.0,117.0,0.0,column_total
+Annexure 31,2024,All roads,age_group,60+,sex,Male,Drivers,killed,4331.0,4331.0,0.0,column_total
+Annexure 31,2024,All roads,age_group,<18,sex,Female,Drivers,killed,241.0,241.0,0.0,column_total
+Annexure 31,2024,All roads,age_group,<18,sex,Male,Drivers,killed,3355.0,3355.0,0.0,column_total
+Annexure 31,2024,All roads,age_group,Age not known,sex,Female,Drivers,killed,180.0,180.0,0.0,column_total
+Annexure 31,2024,All roads,age_group,Age not known,sex,Male,Drivers,killed,2179.0,2179.0,0.0,column_total
+Annexure 32,2024,All roads,age_group,18-25,sex,Female,Passengers,killed,2312.0,2312.0,0.0,column_total
+Annexure 32,2024,All roads,age_group,18-25,sex,Male,Passengers,killed,7995.0,7995.0,0.0,column_total
+Annexure 32,2024,All roads,age_group,25-35,sex,Female,Passengers,killed,3377.0,3377.0,0.0,column_total
+Annexure 32,2024,All roads,age_group,25-35,sex,Male,Passengers,killed,9817.0,9817.0,0.0,column_total
+Annexure 32,2024,All roads,age_group,35-45,sex,Female,Passengers,killed,3272.0,3272.0,0.0,column_total
+Annexure 32,2024,All roads,age_group,35-45,sex,Male,Passengers,killed,8408.0,8408.0,0.0,column_total
+Annexure 32,2024,All roads,age_group,45-60,sex,Female,Passengers,killed,2718.0,2718.0,0.0,column_total
+Annexure 32,2024,All roads,age_group,45-60,sex,Male,Passengers,killed,5722.0,5722.0,0.0,column_total
+Annexure 32,2024,All roads,age_group,60+,sex,Female,Passengers,killed,1168.0,1168.0,0.0,column_total
+Annexure 32,2024,All roads,age_group,60+,sex,Male,Passengers,killed,2430.0,2430.0,0.0,column_total
+Annexure 32,2024,All roads,age_group,<18,sex,Female,Passengers,killed,1145.0,1145.0,0.0,column_total
+Annexure 32,2024,All roads,age_group,<18,sex,Male,Passengers,killed,3121.0,3121.0,0.0,column_total
+Annexure 32,2024,All roads,age_group,Age not known,sex,Female,Passengers,killed,400.0,400.0,0.0,column_total
+Annexure 32,2024,All roads,age_group,Age not known,sex,Male,Passengers,killed,1019.0,1019.0,0.0,column_total
+Annexure 33,2024,All roads,age_group,18-25,sex,Female,Pedestrians,killed,762.0,762.0,0.0,column_total
+Annexure 33,2024,All roads,age_group,18-25,sex,Male,Pedestrians,killed,3571.0,3571.0,0.0,column_total
+Annexure 33,2024,All roads,age_group,25-35,sex,Female,Pedestrians,killed,1230.0,1230.0,0.0,column_total
+Annexure 33,2024,All roads,age_group,25-35,sex,Male,Pedestrians,killed,6051.0,6051.0,0.0,column_total
+Annexure 33,2024,All roads,age_group,35-45,sex,Female,Pedestrians,killed,1298.0,1298.0,0.0,column_total
+Annexure 33,2024,All roads,age_group,35-45,sex,Male,Pedestrians,killed,6338.0,6338.0,0.0,column_total
+Annexure 33,2024,All roads,age_group,45-60,sex,Female,Pedestrians,killed,1767.0,1767.0,0.0,column_total
+Annexure 33,2024,All roads,age_group,45-60,sex,Male,Pedestrians,killed,6669.0,6669.0,0.0,column_total
+Annexure 33,2024,All roads,age_group,60+,sex,Female,Pedestrians,killed,1698.0,1698.0,0.0,column_total
+Annexure 33,2024,All roads,age_group,60+,sex,Male,Pedestrians,killed,4462.0,4462.0,0.0,column_total
+Annexure 33,2024,All roads,age_group,<18,sex,Female,Pedestrians,killed,569.0,569.0,0.0,column_total
+Annexure 33,2024,All roads,age_group,<18,sex,Male,Pedestrians,killed,1319.0,1319.0,0.0,column_total
+Annexure 33,2024,All roads,age_group,Age not known,sex,Female,Pedestrians,killed,147.0,147.0,0.0,column_total
+Annexure 33,2024,All roads,age_group,Age not known,sex,Male,Pedestrians,killed,645.0,645.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Driving on wrong side,,,,accidents,22530.0,22530.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Driving on wrong side,,,,grievous_injured,10608.0,10608.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Driving on wrong side,,,,injured,22467.0,22467.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Driving on wrong side,,,,killed,8327.0,8327.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Driving on wrong side,,,,minor_injured,11859.0,11859.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Drunken driving / alcohol & drugs,,,,accidents,8270.0,8270.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Drunken driving / alcohol & drugs,,,,grievous_injured,3762.0,3762.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Drunken driving / alcohol & drugs,,,,injured,8046.0,8046.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Drunken driving / alcohol & drugs,,,,killed,3204.0,3204.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Drunken driving / alcohol & drugs,,,,minor_injured,4284.0,4284.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Jumping red light,,,,accidents,1559.0,1559.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Jumping red light,,,,grievous_injured,832.0,832.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Jumping red light,,,,injured,1648.0,1648.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Jumping red light,,,,killed,528.0,528.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Jumping red light,,,,minor_injured,816.0,816.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Others,,,,accidents,105389.0,105389.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Others,,,,grievous_injured,51065.0,51065.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Others,,,,injured,100404.0,100404.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Others,,,,killed,38592.0,38592.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Others,,,,minor_injured,49339.0,49339.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Over-speeding,,,,accidents,345024.0,345024.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Over-speeding,,,,grievous_injured,149398.0,149398.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Over-speeding,,,,injured,334045.0,334045.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Over-speeding,,,,killed,124522.0,124522.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Over-speeding,,,,minor_injured,184647.0,184647.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Use of mobile phone,,,,accidents,4935.0,4935.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Use of mobile phone,,,,grievous_injured,2580.0,2580.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Use of mobile phone,,,,injured,4831.0,4831.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Use of mobile phone,,,,killed,2002.0,2002.0,0.0,column_total
+Annexure 35,2024,All roads,traffic_violation,Use of mobile phone,,,,minor_injured,2251.0,2251.0,0.0,column_total
+Annexure 36,2024,All roads,driver_licence,Learner's licence,,,,accidents,16494.0,16494.0,0.0,column_total
+Annexure 36,2024,All roads,driver_licence,Others (not known),,,,accidents,103404.0,103404.0,0.0,column_total
+Annexure 36,2024,All roads,driver_licence,Total,,,,accidents,487707.0,487707.0,0.0,column_total
+Annexure 36,2024,All roads,driver_licence,Valid permanent licence,,,,accidents,332462.0,332462.0,0.0,column_total
+Annexure 36,2024,All roads,driver_licence,Without licence,,,,accidents,35347.0,35347.0,0.0,column_total
+Annexure 37,2024,All roads,safety_device_not_used,Helmet,person_type,Driver,,grievous_injured,27327.0,27327.0,0.0,column_total
+Annexure 37,2024,All roads,safety_device_not_used,Helmet,person_type,Driver,,injured,64520.0,64520.0,0.0,column_total
+Annexure 37,2024,All roads,safety_device_not_used,Helmet,person_type,Driver,,killed,39470.0,39470.0,0.0,column_total
+Annexure 37,2024,All roads,safety_device_not_used,Helmet,person_type,Driver,,minor_injured,37193.0,37193.0,0.0,column_total
+Annexure 37,2024,All roads,safety_device_not_used,Helmet,person_type,Passenger,,grievous_injured,14231.0,14231.0,0.0,column_total
+Annexure 37,2024,All roads,safety_device_not_used,Helmet,person_type,Passenger,,injured,39012.0,39012.0,0.0,column_total
+Annexure 37,2024,All roads,safety_device_not_used,Helmet,person_type,Passenger,,killed,14652.0,14652.0,0.0,column_total
+Annexure 37,2024,All roads,safety_device_not_used,Helmet,person_type,Passenger,,minor_injured,24781.0,24781.0,0.0,column_total
+Annexure 38,2024,All roads,safety_device_not_used,Seat belt,person_type,Driver,,grievous_injured,6614.0,6614.0,0.0,column_total
+Annexure 38,2024,All roads,safety_device_not_used,Seat belt,person_type,Driver,,injured,15695.0,15695.0,0.0,column_total
+Annexure 38,2024,All roads,safety_device_not_used,Seat belt,person_type,Driver,,killed,7489.0,7489.0,0.0,column_total
+Annexure 38,2024,All roads,safety_device_not_used,Seat belt,person_type,Driver,,minor_injured,9081.0,9081.0,0.0,column_total
+Annexure 38,2024,All roads,safety_device_not_used,Seat belt,person_type,Passenger,,grievous_injured,7948.0,7948.0,0.0,column_total
+Annexure 38,2024,All roads,safety_device_not_used,Seat belt,person_type,Passenger,,injured,21458.0,21458.0,0.0,column_total
+Annexure 38,2024,All roads,safety_device_not_used,Seat belt,person_type,Passenger,,killed,6977.0,6977.0,0.0,column_total
+Annexure 38,2024,All roads,safety_device_not_used,Seat belt,person_type,Passenger,,minor_injured,13510.0,13510.0,0.0,column_total
+Annexure 39,2024,All roads,area,Rural,,,,accidents,304090.0,304090.0,0.0,column_total
+Annexure 39,2024,All roads,area,Rural,,,,grievous_injured,140721.0,140721.0,0.0,column_total
+Annexure 39,2024,All roads,area,Rural,,,,injured,301235.0,301235.0,0.0,column_total
+Annexure 39,2024,All roads,area,Rural,,,,killed,125422.0,125422.0,0.0,column_total
+Annexure 39,2024,All roads,area,Rural,,,,minor_injured,160514.0,160514.0,0.0,column_total
+Annexure 39,2024,All roads,area,Total,,,,accidents,487707.0,487707.0,0.0,column_total
+Annexure 39,2024,All roads,area,Total,,,,grievous_injured,218245.0,218245.0,0.0,column_total
+Annexure 39,2024,All roads,area,Total,,,,injured,471441.0,471441.0,0.0,column_total
+Annexure 39,2024,All roads,area,Total,,,,killed,177175.0,177175.0,0.0,column_total
+Annexure 39,2024,All roads,area,Total,,,,minor_injured,253196.0,253196.0,0.0,column_total
+Annexure 39,2024,All roads,area,Urban,,,,accidents,183617.0,183617.0,0.0,column_total
+Annexure 39,2024,All roads,area,Urban,,,,grievous_injured,77524.0,77524.0,0.0,column_total
+Annexure 39,2024,All roads,area,Urban,,,,injured,170206.0,170206.0,0.0,column_total
+Annexure 39,2024,All roads,area,Urban,,,,killed,51753.0,51753.0,0.0,column_total
+Annexure 39,2024,All roads,area,Urban,,,,minor_injured,92682.0,92682.0,0.0,column_total
+Annexure 4,2021,All roads,,,,,,injured,384448.0,384448.0,0.0,column_total
+Annexure 4,2022,All roads,,,,,,injured,443366.0,443366.0,0.0,column_total
+Annexure 4,2023,All roads,,,,,,injured,462825.0,462825.0,0.0,column_total
+Annexure 4,2024,All roads,,,,,,injured,471441.0,471441.0,0.0,column_total
+Annexure 40,2024,All roads,area,Rural,,,,fatal_accidents,115774.0,115774.0,0.0,column_total
+Annexure 40,2024,All roads,area,Total,,,,fatal_accidents,164378.0,164378.0,0.0,column_total
+Annexure 40,2024,All roads,area,Urban,,,,fatal_accidents,48604.0,48604.0,0.0,column_total
+Annexure 41,2024,All roads,month,April,,,,accidents,41781.0,41781.0,0.0,column_total
+Annexure 41,2024,All roads,month,April,,,,fatal_accidents,14367.0,14367.0,0.0,column_total
+Annexure 41,2024,All roads,month,April,,,,grievous_injured,19235.0,19235.0,0.0,column_total
+Annexure 41,2024,All roads,month,April,,,,injured,41221.0,41221.0,0.0,column_total
+Annexure 41,2024,All roads,month,April,,,,killed,15683.0,15683.0,0.0,column_total
+Annexure 41,2024,All roads,month,April,,,,minor_injured,21986.0,21986.0,0.0,column_total
+Annexure 41,2024,All roads,month,August,,,,accidents,37651.0,37651.0,0.0,column_total
+Annexure 41,2024,All roads,month,August,,,,fatal_accidents,12090.0,12090.0,0.0,column_total
+Annexure 41,2024,All roads,month,August,,,,grievous_injured,16636.0,16636.0,0.0,column_total
+Annexure 41,2024,All roads,month,August,,,,injured,36708.0,36708.0,0.0,column_total
+Annexure 41,2024,All roads,month,August,,,,killed,12959.0,12959.0,0.0,column_total
+Annexure 41,2024,All roads,month,August,,,,minor_injured,20072.0,20072.0,0.0,column_total
+Annexure 41,2024,All roads,month,December,,,,accidents,42144.0,42144.0,0.0,column_total
+Annexure 41,2024,All roads,month,December,,,,fatal_accidents,14842.0,14842.0,0.0,column_total
+Annexure 41,2024,All roads,month,December,,,,grievous_injured,17235.0,17235.0,0.0,column_total
+Annexure 41,2024,All roads,month,December,,,,injured,39508.0,39508.0,0.0,column_total
+Annexure 41,2024,All roads,month,December,,,,killed,16007.0,16007.0,0.0,column_total
+Annexure 41,2024,All roads,month,December,,,,minor_injured,22273.0,22273.0,0.0,column_total
+Annexure 41,2024,All roads,month,February,,,,accidents,40023.0,40023.0,0.0,column_total
+Annexure 41,2024,All roads,month,February,,,,fatal_accidents,13434.0,13434.0,0.0,column_total
+Annexure 41,2024,All roads,month,February,,,,grievous_injured,18754.0,18754.0,0.0,column_total
+Annexure 41,2024,All roads,month,February,,,,injured,38542.0,38542.0,0.0,column_total
+Annexure 41,2024,All roads,month,February,,,,killed,14477.0,14477.0,0.0,column_total
+Annexure 41,2024,All roads,month,February,,,,minor_injured,19788.0,19788.0,0.0,column_total
+Annexure 41,2024,All roads,month,January,,,,accidents,40980.0,40980.0,0.0,column_total
+Annexure 41,2024,All roads,month,January,,,,fatal_accidents,13467.0,13467.0,0.0,column_total
+Annexure 41,2024,All roads,month,January,,,,grievous_injured,19196.0,19196.0,0.0,column_total
+Annexure 41,2024,All roads,month,January,,,,injured,39243.0,39243.0,0.0,column_total
+Annexure 41,2024,All roads,month,January,,,,killed,14398.0,14398.0,0.0,column_total
+Annexure 41,2024,All roads,month,January,,,,minor_injured,20047.0,20047.0,0.0,column_total
+Annexure 41,2024,All roads,month,July,,,,accidents,36483.0,36483.0,0.0,column_total
+Annexure 41,2024,All roads,month,July,,,,fatal_accidents,12121.0,12121.0,0.0,column_total
+Annexure 41,2024,All roads,month,July,,,,grievous_injured,16439.0,16439.0,0.0,column_total
+Annexure 41,2024,All roads,month,July,,,,injured,35396.0,35396.0,0.0,column_total
+Annexure 41,2024,All roads,month,July,,,,killed,13033.0,13033.0,0.0,column_total
+Annexure 41,2024,All roads,month,July,,,,minor_injured,18957.0,18957.0,0.0,column_total
+Annexure 41,2024,All roads,month,June,,,,accidents,40031.0,40031.0,0.0,column_total
+Annexure 41,2024,All roads,month,June,,,,fatal_accidents,13842.0,13842.0,0.0,column_total
+Annexure 41,2024,All roads,month,June,,,,grievous_injured,17987.0,17987.0,0.0,column_total
+Annexure 41,2024,All roads,month,June,,,,injured,38625.0,38625.0,0.0,column_total
+Annexure 41,2024,All roads,month,June,,,,killed,14929.0,14929.0,0.0,column_total
+Annexure 41,2024,All roads,month,June,,,,minor_injured,20638.0,20638.0,0.0,column_total
+Annexure 41,2024,All roads,month,March,,,,accidents,43145.0,43145.0,0.0,column_total
+Annexure 41,2024,All roads,month,March,,,,fatal_accidents,14724.0,14724.0,0.0,column_total
+Annexure 41,2024,All roads,month,March,,,,grievous_injured,19588.0,19588.0,0.0,column_total
+Annexure 41,2024,All roads,month,March,,,,injured,40956.0,40956.0,0.0,column_total
+Annexure 41,2024,All roads,month,March,,,,killed,15809.0,15809.0,0.0,column_total
+Annexure 41,2024,All roads,month,March,,,,minor_injured,21368.0,21368.0,0.0,column_total
+Annexure 41,2024,All roads,month,May,,,,accidents,43289.0,43289.0,0.0,column_total
+Annexure 41,2024,All roads,month,May,,,,fatal_accidents,14876.0,14876.0,0.0,column_total
+Annexure 41,2024,All roads,month,May,,,,grievous_injured,19848.0,19848.0,0.0,column_total
+Annexure 41,2024,All roads,month,May,,,,injured,43059.0,43059.0,0.0,column_total
+Annexure 41,2024,All roads,month,May,,,,killed,16070.0,16070.0,0.0,column_total
+Annexure 41,2024,All roads,month,May,,,,minor_injured,23211.0,23211.0,0.0,column_total
+Annexure 41,2024,All roads,month,November,,,,accidents,42413.0,42413.0,0.0,column_total
+Annexure 41,2024,All roads,month,November,,,,fatal_accidents,14723.0,14723.0,0.0,column_total
+Annexure 41,2024,All roads,month,November,,,,grievous_injured,18215.0,18215.0,0.0,column_total
+Annexure 41,2024,All roads,month,November,,,,injured,40970.0,40970.0,0.0,column_total
+Annexure 41,2024,All roads,month,November,,,,killed,15922.0,15922.0,0.0,column_total
+Annexure 41,2024,All roads,month,November,,,,minor_injured,22755.0,22755.0,0.0,column_total
+Annexure 41,2024,All roads,month,October,,,,accidents,41986.0,41986.0,0.0,column_total
+Annexure 41,2024,All roads,month,October,,,,fatal_accidents,13999.0,13999.0,0.0,column_total
+Annexure 41,2024,All roads,month,October,,,,grievous_injured,18325.0,18325.0,0.0,column_total
+Annexure 41,2024,All roads,month,October,,,,injured,40191.0,40191.0,0.0,column_total
+Annexure 41,2024,All roads,month,October,,,,killed,15047.0,15047.0,0.0,column_total
+Annexure 41,2024,All roads,month,October,,,,minor_injured,21866.0,21866.0,0.0,column_total
+Annexure 41,2024,All roads,month,September,,,,accidents,37781.0,37781.0,0.0,column_total
+Annexure 41,2024,All roads,month,September,,,,fatal_accidents,11893.0,11893.0,0.0,column_total
+Annexure 41,2024,All roads,month,September,,,,grievous_injured,16787.0,16787.0,0.0,column_total
+Annexure 41,2024,All roads,month,September,,,,injured,37022.0,37022.0,0.0,column_total
+Annexure 41,2024,All roads,month,September,,,,killed,12841.0,12841.0,0.0,column_total
+Annexure 41,2024,All roads,month,September,,,,minor_injured,20235.0,20235.0,0.0,column_total
+Annexure 41,2024,All roads,month,Total,,,,accidents,487707.0,487707.0,0.0,column_total
+Annexure 41,2024,All roads,month,Total,,,,fatal_accidents,164378.0,164378.0,0.0,column_total
+Annexure 41,2024,All roads,month,Total,,,,grievous_injured,218245.0,218245.0,0.0,column_total
+Annexure 41,2024,All roads,month,Total,,,,injured,471441.0,471441.0,0.0,column_total
+Annexure 41,2024,All roads,month,Total,,,,killed,177175.0,177175.0,0.0,column_total
+Annexure 41,2024,All roads,month,Total,,,,minor_injured,253196.0,253196.0,0.0,column_total
+Annexure 42,2024,All roads,time_of_day,00-03 (night),,,,accidents,25001.0,25001.0,0.0,column_total
+Annexure 42,2024,All roads,time_of_day,03-06 (night),,,,accidents,23398.0,23398.0,0.0,column_total
+Annexure 42,2024,All roads,time_of_day,06-09 (day),,,,accidents,49395.0,49395.0,0.0,column_total
+Annexure 42,2024,All roads,time_of_day,09-12 (day),,,,accidents,68287.0,68287.0,0.0,column_total
+Annexure 42,2024,All roads,time_of_day,12-15 (day),,,,accidents,71386.0,71386.0,0.0,column_total
+Annexure 42,2024,All roads,time_of_day,15-18 (day),,,,accidents,85010.0,85010.0,0.0,column_total
+Annexure 42,2024,All roads,time_of_day,18-21 (night),,,,accidents,102897.0,102897.0,0.0,column_total
+Annexure 42,2024,All roads,time_of_day,21-24 (night),,,,accidents,56215.0,56215.0,0.0,column_total
+Annexure 42,2024,All roads,time_of_day,Total,,,,accidents,487707.0,487707.0,0.0,column_total
+Annexure 42,2024,All roads,time_of_day,Unknown,,,,accidents,6118.0,6118.0,0.0,column_total
+Annexure 43,2023,All roads,,,,,,accidents,480583.0,480583.0,0.0,column_total
+Annexure 43,2024,All roads,,,,,,accidents,487707.0,487707.0,0.0,column_total
+Annexure 44,2023,All roads,,,,,,killed,172890.0,172890.0,0.0,column_total
+Annexure 44,2024,All roads,,,,,,killed,177175.0,177175.0,0.0,column_total
+Annexure 45,2024,All roads,weather,Foggy & misty,,,,accidents,4407.0,4407.0,0.0,column_total
+Annexure 45,2024,All roads,weather,Foggy & misty,,,,grievous_injured,2002.0,2002.0,0.0,column_total
+Annexure 45,2024,All roads,weather,Foggy & misty,,,,injured,3634.0,3634.0,0.0,column_total
+Annexure 45,2024,All roads,weather,Foggy & misty,,,,killed,1298.0,1298.0,0.0,column_total
+Annexure 45,2024,All roads,weather,Foggy & misty,,,,minor_injured,1632.0,1632.0,0.0,column_total
+Annexure 45,2024,All roads,weather,Hail/sleet,,,,accidents,651.0,651.0,0.0,column_total
+Annexure 45,2024,All roads,weather,Hail/sleet,,,,grievous_injured,361.0,361.0,0.0,column_total
+Annexure 45,2024,All roads,weather,Hail/sleet,,,,injured,506.0,506.0,0.0,column_total
+Annexure 45,2024,All roads,weather,Hail/sleet,,,,killed,259.0,259.0,0.0,column_total
+Annexure 45,2024,All roads,weather,Hail/sleet,,,,minor_injured,145.0,145.0,0.0,column_total
+Annexure 45,2024,All roads,weather,Others,,,,accidents,7452.0,7452.0,0.0,column_total
+Annexure 45,2024,All roads,weather,Others,,,,grievous_injured,2568.0,2568.0,0.0,column_total
+Annexure 45,2024,All roads,weather,Others,,,,injured,6144.0,6144.0,0.0,column_total
+Annexure 45,2024,All roads,weather,Others,,,,killed,2271.0,2271.0,0.0,column_total
+Annexure 45,2024,All roads,weather,Others,,,,minor_injured,3576.0,3576.0,0.0,column_total
+Annexure 45,2024,All roads,weather,Rainy,,,,accidents,4548.0,4548.0,0.0,column_total
+Annexure 45,2024,All roads,weather,Rainy,,,,grievous_injured,1704.0,1704.0,0.0,column_total
+Annexure 45,2024,All roads,weather,Rainy,,,,injured,4381.0,4381.0,0.0,column_total
+Annexure 45,2024,All roads,weather,Rainy,,,,killed,1093.0,1093.0,0.0,column_total
+Annexure 45,2024,All roads,weather,Rainy,,,,minor_injured,2677.0,2677.0,0.0,column_total
+Annexure 45,2024,All roads,weather,Sunny/clear,,,,accidents,65069.0,65069.0,0.0,column_total
+Annexure 45,2024,All roads,weather,Sunny/clear,,,,grievous_injured,29730.0,29730.0,0.0,column_total
+Annexure 45,2024,All roads,weather,Sunny/clear,,,,injured,60391.0,60391.0,0.0,column_total
+Annexure 45,2024,All roads,weather,Sunny/clear,,,,killed,12265.0,12265.0,0.0,column_total
+Annexure 45,2024,All roads,weather,Sunny/clear,,,,minor_injured,30661.0,30661.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Auto Rickshaws,,,,accidents,3824.0,3824.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Auto Rickshaws,,,,grievous_injured,1841.0,1841.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Auto Rickshaws,,,,killed,663.0,663.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Auto Rickshaws,,,,minor_injured,2344.0,2344.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Bicycles,,,,accidents,2012.0,2012.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Bicycles,,,,grievous_injured,1010.0,1010.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Bicycles,,,,killed,619.0,619.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Bicycles,,,,minor_injured,531.0,531.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Buses,,,,accidents,1959.0,1959.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Buses,,,,grievous_injured,926.0,926.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Buses,,,,killed,331.0,331.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Buses,,,,minor_injured,1118.0,1118.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,"Cars, Taxis, Vans & LMV",,,,accidents,11756.0,11756.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,"Cars, Taxis, Vans & LMV",,,,grievous_injured,2255.0,2255.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,"Cars, Taxis, Vans & LMV",,,,killed,1552.0,1552.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,"Cars, Taxis, Vans & LMV",,,,minor_injured,4757.0,4757.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Other Non-Motorised Vehicles (incl. E-rickshaw),,,,accidents,1158.0,1158.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Other Non-Motorised Vehicles (incl. E-rickshaw),,,,grievous_injured,440.0,440.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Other Non-Motorised Vehicles (incl. E-rickshaw),,,,killed,329.0,329.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Other Non-Motorised Vehicles (incl. E-rickshaw),,,,minor_injured,743.0,743.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Others,,,,accidents,2440.0,2440.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Others,,,,grievous_injured,705.0,705.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Others,,,,killed,829.0,829.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Others,,,,minor_injured,1071.0,1071.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Pedestrian,,,,accidents,18394.0,18394.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Pedestrian,,,,grievous_injured,8396.0,8396.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Pedestrian,,,,killed,4328.0,4328.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Pedestrian,,,,minor_injured,7022.0,7022.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Trucks/Lorries,,,,accidents,2179.0,2179.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Trucks/Lorries,,,,grievous_injured,810.0,810.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Trucks/Lorries,,,,killed,626.0,626.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Trucks/Lorries,,,,minor_injured,726.0,726.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Two Wheelers,,,,accidents,38405.0,38405.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Two Wheelers,,,,grievous_injured,19982.0,19982.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Two Wheelers,,,,killed,7909.0,7909.0,0.0,column_total
+Annexure 46,2024,All roads,impacting_vehicle,Two Wheelers,,,,minor_injured,20379.0,20379.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Driving on wrong side,,,,accidents,3764.0,3764.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Driving on wrong side,,,,grievous_injured,1484.0,1484.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Driving on wrong side,,,,injured,3359.0,3359.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Driving on wrong side,,,,killed,899.0,899.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Driving on wrong side,,,,minor_injured,1875.0,1875.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Drunken driving / alcohol & drugs,,,,accidents,1642.0,1642.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Drunken driving / alcohol & drugs,,,,grievous_injured,600.0,600.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Drunken driving / alcohol & drugs,,,,injured,1389.0,1389.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Drunken driving / alcohol & drugs,,,,killed,425.0,425.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Drunken driving / alcohol & drugs,,,,minor_injured,789.0,789.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Jumping red light,,,,accidents,615.0,615.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Jumping red light,,,,grievous_injured,232.0,232.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Jumping red light,,,,injured,658.0,658.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Jumping red light,,,,killed,127.0,127.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Jumping red light,,,,minor_injured,426.0,426.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Others,,,,accidents,21917.0,21917.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Others,,,,grievous_injured,11340.0,11340.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Others,,,,injured,20731.0,20731.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Others,,,,killed,4674.0,4674.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Others,,,,minor_injured,9391.0,9391.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Over-speeding,,,,accidents,53542.0,53542.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Over-speeding,,,,grievous_injured,22454.0,22454.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Over-speeding,,,,injured,48275.0,48275.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Over-speeding,,,,killed,10895.0,10895.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Over-speeding,,,,minor_injured,25821.0,25821.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Use of mobile phone,,,,accidents,647.0,647.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Use of mobile phone,,,,grievous_injured,255.0,255.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Use of mobile phone,,,,injured,644.0,644.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Use of mobile phone,,,,killed,166.0,166.0,0.0,column_total
+Annexure 47,2024,All roads,traffic_violation,Use of mobile phone,,,,minor_injured,389.0,389.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Bridge,,,,accidents,2616.0,2616.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Bridge,,,,grievous_injured,1039.0,1039.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Bridge,,,,injured,2220.0,2220.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Bridge,,,,killed,849.0,849.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Bridge,,,,minor_injured,1181.0,1181.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Culvert,,,,accidents,1215.0,1215.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Culvert,,,,grievous_injured,433.0,433.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Culvert,,,,injured,1044.0,1044.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Culvert,,,,killed,405.0,405.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Culvert,,,,minor_injured,611.0,611.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Curved road,,,,accidents,7385.0,7385.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Curved road,,,,grievous_injured,4102.0,4102.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Curved road,,,,injured,7119.0,7119.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Curved road,,,,killed,1650.0,1650.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Curved road,,,,minor_injured,3017.0,3017.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Ongoing road works/under construction,,,,accidents,1515.0,1515.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Ongoing road works/under construction,,,,grievous_injured,756.0,756.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Ongoing road works/under construction,,,,injured,1470.0,1470.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Ongoing road works/under construction,,,,killed,444.0,444.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Ongoing road works/under construction,,,,minor_injured,714.0,714.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Others,,,,accidents,11521.0,11521.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Others,,,,grievous_injured,5918.0,5918.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Others,,,,injured,10881.0,10881.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Others,,,,killed,1749.0,1749.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Others,,,,minor_injured,4963.0,4963.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Pot holes,,,,accidents,1298.0,1298.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Pot holes,,,,grievous_injured,434.0,434.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Pot holes,,,,injured,1030.0,1030.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Pot holes,,,,killed,449.0,449.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Pot holes,,,,minor_injured,596.0,596.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Steep grade,,,,accidents,584.0,584.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Steep grade,,,,grievous_injured,246.0,246.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Steep grade,,,,injured,476.0,476.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Steep grade,,,,killed,252.0,252.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Steep grade,,,,minor_injured,230.0,230.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Straight road,,,,accidents,55993.0,55993.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Straight road,,,,grievous_injured,23437.0,23437.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Straight road,,,,injured,50816.0,50816.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Straight road,,,,killed,11388.0,11388.0,0.0,column_total
+Annexure 48,2024,All roads,road_feature,Straight road,,,,minor_injured,27379.0,27379.0,0.0,column_total
+Annexure 49,2024,All roads,junction_type,Four arm junction,,,,accidents,6587.0,6587.0,0.0,column_total
+Annexure 49,2024,All roads,junction_type,Four arm junction,,,,grievous_injured,2437.0,2437.0,0.0,column_total
+Annexure 49,2024,All roads,junction_type,Four arm junction,,,,injured,5626.0,5626.0,0.0,column_total
+Annexure 49,2024,All roads,junction_type,Four arm junction,,,,killed,1076.0,1076.0,0.0,column_total
+Annexure 49,2024,All roads,junction_type,Four arm junction,,,,minor_injured,3189.0,3189.0,0.0,column_total
+Annexure 49,2024,All roads,junction_type,Round about junction,,,,accidents,3675.0,3675.0,0.0,column_total
+Annexure 49,2024,All roads,junction_type,Round about junction,,,,grievous_injured,1285.0,1285.0,0.0,column_total
+Annexure 49,2024,All roads,junction_type,Round about junction,,,,injured,3790.0,3790.0,0.0,column_total
+Annexure 49,2024,All roads,junction_type,Round about junction,,,,killed,775.0,775.0,0.0,column_total
+Annexure 49,2024,All roads,junction_type,Round about junction,,,,minor_injured,2505.0,2505.0,0.0,column_total
+Annexure 49,2024,All roads,junction_type,Staggered junction,,,,accidents,2173.0,2173.0,0.0,column_total
+Annexure 49,2024,All roads,junction_type,Staggered junction,,,,grievous_injured,789.0,789.0,0.0,column_total
+Annexure 49,2024,All roads,junction_type,Staggered junction,,,,injured,1757.0,1757.0,0.0,column_total
+Annexure 49,2024,All roads,junction_type,Staggered junction,,,,killed,631.0,631.0,0.0,column_total
+Annexure 49,2024,All roads,junction_type,Staggered junction,,,,minor_injured,968.0,968.0,0.0,column_total
+Annexure 49,2024,All roads,junction_type,T-junction,,,,accidents,9116.0,9116.0,0.0,column_total
+Annexure 49,2024,All roads,junction_type,T-junction,,,,grievous_injured,3641.0,3641.0,0.0,column_total
+Annexure 49,2024,All roads,junction_type,T-junction,,,,injured,8772.0,8772.0,0.0,column_total
+Annexure 49,2024,All roads,junction_type,T-junction,,,,killed,1427.0,1427.0,0.0,column_total
+Annexure 49,2024,All roads,junction_type,T-junction,,,,minor_injured,5131.0,5131.0,0.0,column_total
+Annexure 49,2024,All roads,junction_type,Y-junction,,,,accidents,3062.0,3062.0,0.0,column_total
+Annexure 49,2024,All roads,junction_type,Y-junction,,,,grievous_injured,1361.0,1361.0,0.0,column_total
+Annexure 49,2024,All roads,junction_type,Y-junction,,,,injured,2715.0,2715.0,0.0,column_total
+Annexure 49,2024,All roads,junction_type,Y-junction,,,,killed,594.0,594.0,0.0,column_total
+Annexure 49,2024,All roads,junction_type,Y-junction,,,,minor_injured,1354.0,1354.0,0.0,column_total
+Annexure 5,2021,All roads,,,,,,fatal_accidents,142163.0,142163.0,0.0,column_total
+Annexure 5,2022,All roads,,,,,,fatal_accidents,155781.0,155781.0,0.0,column_total
+Annexure 5,2023,All roads,,,,,,fatal_accidents,160509.0,160509.0,0.0,column_total
+Annexure 5,2024,All roads,,,,,,fatal_accidents,164378.0,164378.0,0.0,column_total
+Annexure 50,2024,All roads,traffic_control,Flashing signal/blinker,,,,accidents,1173.0,1173.0,0.0,column_total
+Annexure 50,2024,All roads,traffic_control,Flashing signal/blinker,,,,grievous_injured,508.0,508.0,0.0,column_total
+Annexure 50,2024,All roads,traffic_control,Flashing signal/blinker,,,,injured,1005.0,1005.0,0.0,column_total
+Annexure 50,2024,All roads,traffic_control,Flashing signal/blinker,,,,killed,346.0,346.0,0.0,column_total
+Annexure 50,2024,All roads,traffic_control,Flashing signal/blinker,,,,minor_injured,497.0,497.0,0.0,column_total
+Annexure 50,2024,All roads,traffic_control,Police controlled,,,,accidents,3072.0,3072.0,0.0,column_total
+Annexure 50,2024,All roads,traffic_control,Police controlled,,,,grievous_injured,1436.0,1436.0,0.0,column_total
+Annexure 50,2024,All roads,traffic_control,Police controlled,,,,injured,2673.0,2673.0,0.0,column_total
+Annexure 50,2024,All roads,traffic_control,Police controlled,,,,killed,580.0,580.0,0.0,column_total
+Annexure 50,2024,All roads,traffic_control,Police controlled,,,,minor_injured,1237.0,1237.0,0.0,column_total
+Annexure 50,2024,All roads,traffic_control,Stop sign,,,,accidents,1127.0,1127.0,0.0,column_total
+Annexure 50,2024,All roads,traffic_control,Stop sign,,,,grievous_injured,393.0,393.0,0.0,column_total
+Annexure 50,2024,All roads,traffic_control,Stop sign,,,,injured,961.0,961.0,0.0,column_total
+Annexure 50,2024,All roads,traffic_control,Stop sign,,,,killed,291.0,291.0,0.0,column_total
+Annexure 50,2024,All roads,traffic_control,Stop sign,,,,minor_injured,568.0,568.0,0.0,column_total
+Annexure 50,2024,All roads,traffic_control,Traffic light signal,,,,accidents,4713.0,4713.0,0.0,column_total
+Annexure 50,2024,All roads,traffic_control,Traffic light signal,,,,grievous_injured,2163.0,2163.0,0.0,column_total
+Annexure 50,2024,All roads,traffic_control,Traffic light signal,,,,injured,4178.0,4178.0,0.0,column_total
+Annexure 50,2024,All roads,traffic_control,Traffic light signal,,,,killed,689.0,689.0,0.0,column_total
+Annexure 50,2024,All roads,traffic_control,Traffic light signal,,,,minor_injured,2015.0,2015.0,0.0,column_total
+Annexure 50,2024,All roads,traffic_control,Uncontrolled,,,,accidents,14528.0,14528.0,0.0,column_total
+Annexure 50,2024,All roads,traffic_control,Uncontrolled,,,,grievous_injured,5013.0,5013.0,0.0,column_total
+Annexure 50,2024,All roads,traffic_control,Uncontrolled,,,,injured,13843.0,13843.0,0.0,column_total
+Annexure 50,2024,All roads,traffic_control,Uncontrolled,,,,killed,2597.0,2597.0,0.0,column_total
+Annexure 50,2024,All roads,traffic_control,Uncontrolled,,,,minor_injured,8830.0,8830.0,0.0,column_total
+Annexure 7,2024,All roads,accident_type,Fatal,,,,accidents,164378.0,164378.0,0.0,column_total
+Annexure 7,2024,All roads,accident_type,Grievous injury,,,,accidents,161225.0,161225.0,0.0,column_total
+Annexure 7,2024,All roads,accident_type,Minor injury,,,,accidents,133904.0,133904.0,0.0,column_total
+Annexure 7,2024,All roads,accident_type,Non-injury,,,,accidents,28200.0,28200.0,0.0,column_total
+Annexure 7,2024,All roads,accident_type,Total,,,,accidents,487707.0,487707.0,0.0,column_total
+Annexure 8,2024,All roads,,,,,,grievous_injured,218245.0,218245.0,0.0,column_total
+Annexure 8,2024,All roads,,,,,,injured,471441.0,471441.0,0.0,column_total
+Annexure 8,2024,All roads,,,,,,minor_injured,253196.0,253196.0,0.0,column_total
+Annexure 9,2021,National Highways,,,,,,accidents,128825.0,128825.0,0.0,column_total
+Annexure 9,2022,National Highways,,,,,,accidents,151997.0,151997.0,0.0,column_total
+Annexure 9,2023,National Highways,,,,,,accidents,150177.0,150177.0,0.0,column_total
+Annexure 9,2024,National Highways,,,,,,accidents,150958.0,150958.0,0.0,column_total

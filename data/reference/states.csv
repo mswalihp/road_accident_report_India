@@ -1,0 +1,37 @@
+sno_2024,state_code,state_name,type,region
+1,AP,Andhra Pradesh,State,South
+2,AR,Arunachal Pradesh,State,North East
+3,AS,Assam,State,North East
+4,BR,Bihar,State,East
+5,CG,Chhattisgarh,State,Central
+6,GA,Goa,State,West
+7,GJ,Gujarat,State,West
+8,HR,Haryana,State,North
+9,HP,Himachal Pradesh,State,North
+10,JH,Jharkhand,State,East
+11,KA,Karnataka,State,South
+12,KL,Kerala,State,South
+13,MP,Madhya Pradesh,State,Central
+14,MH,Maharashtra,State,West
+15,MN,Manipur,State,North East
+16,ML,Meghalaya,State,North East
+17,MZ,Mizoram,State,North East
+18,NL,Nagaland,State,North East
+19,OD,Odisha,State,East
+20,PB,Punjab,State,North
+21,RJ,Rajasthan,State,North
+22,SK,Sikkim,State,North East
+23,TN,Tamil Nadu,State,South
+24,TS,Telangana,State,South
+25,TR,Tripura,State,North East
+26,UK,Uttarakhand,State,North
+27,UP,Uttar Pradesh,State,North
+28,WB,West Bengal,State,East
+29,AN,Andaman & Nicobar Islands,UT,Islands
+30,CH,Chandigarh,UT,North
+31,DH,Dadra & Nagar Haveli and Daman & Diu,UT,West
+32,DL,Delhi,UT,North
+33,JK,Jammu & Kashmir,UT,North
+34,LA,Ladakh,UT,North
+35,LD,Lakshadweep,UT,Islands
+36,PY,Puducherry,UT,South
