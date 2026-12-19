@@ -1,8 +1,8 @@
 # Road Accidents in India: open data and dashboard
 
 Machine-readable data extracted from the Ministry of Road Transport & Highways (MoRTH) annual report
-**"Road Accidents in India"**, plus derived indicators for comparing States/UTs fairly. A dashboard
-(GitHub Pages) will be built on these files.
+**"Road Accidents in India"**, plus derived indicators for comparing States/UTs fairly. An interactive
+dashboard (`index.html`, served by GitHub Pages) reads one file, `data/dashboard/dashboard_data.json`.
 
 > Status: **pilot, 2024 edition only.** Earlier editions will be added and consolidated next.
 
@@ -29,6 +29,13 @@ Key files:
   Completeness Score.
 * `data/processed/national_timeseries.csv`: India 1970-2024.
 
+## Dashboard
+
+Open `index.html` through a web server (for example `python3 -m http.server`, then visit
+http://localhost:8000). On GitHub: Settings -> Pages -> Deploy from a branch -> `main` / `(root)`.
+The site then appears at `https://<your-username>.github.io/road-accidents-india/`.
+Rebuild its data file with `python3 scripts/build_dashboard_data.py`.
+
 ## Data quality
 
 * **All 957 count columns** in the State/UT and city annexures add up exactly to the printed
@@ -44,6 +51,12 @@ Key files:
 pip install -r requirements.txt     # plus poppler-utils for pdftotext
 ./run_pipeline.sh data/raw/road_accidents_in_india_2024.pdf 2024
 ```
+
+## Licence
+
+* Code (`scripts/`, `index.html`, `assets/`): MIT, see `LICENSE`.
+* Derived data and documentation (`data/`, `docs/`): CC BY 4.0, see `LICENSE-DATA.md`.
+  Please credit MoRTH as the original source.
 
 ## Caveats
 

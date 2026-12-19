@@ -9,3 +9,4 @@ python3 scripts/repair.py data/interim/annexures_long_${ED}.csv data/interim/row
 python3 scripts/validate.py data/interim/annexures_long_${ED}_repaired.csv data/validation
 python3 scripts/build_processed.py "$ED"
 python3 scripts/derive_indicators.py
+python3 scripts/build_dashboard_data.py

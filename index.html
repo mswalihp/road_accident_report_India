@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Road Accidents in India</title>
+<meta name="description" content="State-by-state road accident data for India from the MoRTH report, with fair comparisons per population, vehicle and road length, and a check on how completely each state records crashes.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%23141414%27/%3E%3Cpath d=%27M16 4v6M16 13v6M16 22v6%27 stroke=%27%23f2a600%27 stroke-width=%273%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="hero-kicker" id="heroKicker">Road Accidents in India</p>
+      <h1 id="heroTitle">Every <span id="heroEvery">3 minutes</span>, someone is killed on an Indian road.</h1>
+      <p class="hero-sub" id="heroSub">Loading the 2024 figures…</p>
+    </div>
+    <div class="lanes" id="lanes" aria-label="How often deaths, injuries and accidents happen, at the 2024 average rate">
+      <!-- filled by app.js -->
+    </div>
+  </div>
+  <p class="wrap hero-note" id="heroNote">Averages at 2024 rates, counted from midnight India time. This is not a forecast of when the next one happens.</p>
+</header>
+
+<nav class="nav" id="nav" aria-label="Sections">
+  <div class="wrap nav-inner">
+    <a href="#overview">Overview</a>
+    <a href="#states">States</a>
+    <a href="#reporting">Reporting quality</a>
+    <a href="#explore">Explore</a>
+    <a href="#cities">Cities</a>
+    <a href="#method">Method</a>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="Change colour theme">Theme: auto</button>
+  </div>
+</nav>
+
+<main>
+  <!-- ============ OVERVIEW ============ -->
+  <section class="sec" id="overview">
+    <div class="wrap">
+      <h2>Overview</h2>
+      <p class="lede" id="overviewLede"></p>
+      <div class="kpis" id="kpis"></div>
+
+      <div class="card">
+        <div class="filters" role="group" aria-label="Trend filters">
+          <label>Measure
+            <select id="trendMeasure"></select>
+          </label>
+          <label>Years
+            <select id="trendRange">
+              <option value="all">1970 to latest</option>
+              <option value="20" selected>Last 20 years</option>
+              <option value="10">Last 10 years</option>
+            </select>
+          </label>
+        </div>
+        <h3 id="trendTitle" class="card-title"></h3>
+        <div id="trendChart" class="chart" role="img" aria-label="Line chart of the selected measure over time"></div>
+        <p class="note" id="trendNote"></p>
+        <div id="trendTable"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATES ============ -->
+  <section class="sec alt" id="states">
+    <div class="wrap">
+      <h2>Comparing states fairly</h2>
+      <p class="lede">A large state will always have more deaths than a small one. Pick a measure, then change <em>per</em> from “total” to a rate. The ranking usually changes a lot.</p>
+
+      <div class="filters" role="group" aria-label="State comparison filters">
+        <label>Measure
+          <select id="stMeasure"></select>
+        </label>
+        <label>Per
+          <select id="stNorm"></select>
+        </label>
+      </div>
+      <p class="note" id="stNormNote"></p>
+
+      <div class="states-grid">
+        <div class="card map-card">
+          <div class="tilemap" id="tilemap" role="group" aria-label="Map of States and Union Territories, one tile each"></div>
+          <div class="legend-row" id="mapLegend"></div>
+          <p class="note">Each tile is one State or Union Territory, placed roughly where it sits on the map. This is a tile map, not a boundary map, so size does not reflect area.</p>
+        </div>
+        <div class="card rank-card">
+          <h3 class="card-title" id="rankTitle"></h3>
+          <div id="rankList" class="rank-list"></div>
+        </div>
+      </div>
+
+      <div class="card profile" id="profile">
+        <div class="profile-head">
+          <label>State profile
+            <select id="profileSel"></select>
+          </label>
+          <div id="profileSignal" class="profile-signal"></div>
+        </div>
+        <div class="profile-grid">
+          <div id="profileFacts" class="facts"></div>
+          <div>
+            <h3 class="card-title" id="profileTrendTitle"></h3>
+            <div id="profileTrend" class="chart" role="img" aria-label="Line chart of deaths per lakh population, state against India"></div>
+            <div id="profileTrendTable"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REPORTING QUALITY ============ -->
+  <section class="sec" id="reporting">
+    <div class="wrap">
+      <h2>How completely does each state record crashes?</h2>
+      <p class="lede">Police records are the source of every number here. A death is almost always recorded. A minor crash or an injury is only recorded if someone reports it and the police write it up. Where a state records mostly serious crashes, it shows up as <strong>very few injuries and damage-only crashes for every death</strong>, and an unusually high share of recorded crashes that kill someone.</p>
+
+      <div class="rq-grid">
+        <div class="card">
+          <h3 class="card-title">Recorded crashes that are deadly vs injuries recorded per death</h3>
+          <div id="rqScatter" class="chart scatter" role="img" aria-label="Scatter chart of each state: injuries recorded per death against deaths per 100 accidents"></div>
+          <div class="legend" id="rqLegend"></div>
+          <p class="note">States toward the <strong>top left</strong> record few injuries per death and a very high share of deadly crashes, a pattern consistent with mainly serious crashes being recorded. Hill states can sit higher for real reasons, because crashes there are more often deadly. Only States and UTs with at least 100 deaths are scored.</p>
+        </div>
+        <div class="card">
+          <div class="filters" role="group" aria-label="Recording check filter">
+            <label>State
+              <select id="rqSel"></select>
+            </label>
+          </div>
+          <h3 class="card-title" id="rqPerDeathTitle"></h3>
+          <div id="rqPerDeath"></div>
+          <p class="note" id="rqPerDeathNote"></p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title">All States and UTs, 2024</h3>
+        <div class="table-wrap">
+          <table class="data" id="rqTable"></table>
+        </div>
+        <p class="note">The <strong>recording signal</strong> compares a state’s injured-per-death, accidents-per-death and damage-only-crash share with other states (3 bars is the fullest pattern). It describes how crashes are recorded, not how safe the roads are. Details in <a data-doc="docs/indicator_plan.md">the method note</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPLORE ============ -->
+  <section class="sec alt" id="explore">
+    <div class="wrap">
+      <h2>Explore causes, victims and timing</h2>
+      <p class="lede">Choose India or a state, then pick a view. Everything on this part of the page follows the area you choose.</p>
+
+      <div class="filters" role="group" aria-label="Explore filters">
+        <label>Area
+          <select id="exArea"></select>
+        </label>
+        <div class="tabs" role="tablist" aria-label="View" id="exTabs">
+          <button role="tab" data-view="causes" aria-selected="true">Causes and conditions</button>
+          <button role="tab" data-view="victims" aria-selected="false">Who is killed, by what</button>
+          <button role="tab" data-view="when" aria-selected="false">When</button>
+        </div>
+      </div>
+
+      <div class="stats" id="exStats"></div>
+
+      <div id="viewCauses" class="card view">
+        <div class="filters inner-filters" role="group" aria-label="Breakdown options">
+          <label>Break down by
+            <select id="exDim"></select>
+          </label>
+          <label>Show
+            <select id="exMeasure">
+              <option value="killed">Deaths</option>
+              <option value="accidents">Accidents</option>
+              <option value="ksi">Killed or seriously injured</option>
+              <option value="severity">Deaths per 100 accidents</option>
+            </select>
+          </label>
+        </div>
+        <h3 class="card-title" id="exTitle"></h3>
+        <div id="exBars" class="hbars"></div>
+        <p class="note" id="exNote"></p>
+      </div>
+
+      <div id="viewVictims" class="card view" hidden>
+        <div class="filters inner-filters" role="group" aria-label="Matrix options">
+          <label>Show
+            <select id="xtMode">
+              <option value="count">Number of deaths</option>
+              <option value="row">Share of each group’s deaths (%)</option>
+            </select>
+          </label>
+        </div>
+        <h3 class="card-title" id="xtTitle"></h3>
+        <div class="table-wrap"><table class="heat" id="xtTable"></table></div>
+        <p class="note" id="xtNote"></p>
+      </div>
+
+      <div id="viewWhen" class="view" hidden>
+        <div class="when-grid">
+          <div class="card">
+            <h3 class="card-title" id="moTitle"></h3>
+            <div id="moChart" class="chart" role="img" aria-label="Column chart of deaths by month"></div>
+            <div id="moTable"></div>
+          </div>
+          <div class="card">
+            <h3 class="card-title" id="hrTitle"></h3>
+            <div id="hrChart" class="chart" role="img" aria-label="Column chart of accidents by time of day"></div>
+            <div id="hrTable"></div>
+            <p class="note">Deaths by time of day are not published, only accidents. Evening (6 to 9 pm) is the busiest slot nationally.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CITIES ============ -->
+  <section class="sec" id="cities">
+    <div class="wrap">
+      <h2>Million-plus cities</h2>
+      <p class="lede">The report covers 50 cities with a population above a million. City populations are not published in the report, so these are totals, not rates.</p>
+      <div class="card">
+        <div class="table-wrap"><table class="data" id="cityTable"></table></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ METHOD ============ -->
+  <section class="sec alt" id="method">
+    <div class="wrap method">
+      <h2>How to read this</h2>
+      <div class="method-grid">
+        <div>
+          <h3>Where the numbers come from</h3>
+          <p>Every figure is taken from the tables and annexures of <em>Road Accidents in India</em>, published by the Ministry of Road Transport and Highways (MoRTH), compiled from police FIRs. This is a pilot built from the <strong id="mEdition">2024</strong> edition. Earlier editions will be added. Every extracted column was checked against the report’s own totals.</p>
+          <h3>Fair comparison</h3>
+          <p>The report prints rates only for accidents, deaths and injuries. Population, registered vehicles and road length for each state were worked back out of those rates, then used to put every other measure on the same footing. State populations add up to within 0.03% of the national figure. Vehicle counts are for 2022, the latest year in the report, and are counted where a vehicle is registered, which flatters places like Delhi.</p>
+          <h3>“Killed or seriously injured”</h3>
+          <p>States disagree on what counts as a <em>grievous</em> injury. In Delhi about 5% of injuries are called grievous, in Tripura about 99%. To compare states, the standardised measure here counts all deaths plus the national share (46%) of each state’s injuries.</p>
+        </div>
+        <div>
+          <h3>Limits</h3>
+          <ul>
+            <li>Police-recorded data. Under-recording of non-fatal crashes differs between states, and the recording signal is a pattern check, not an audit.</li>
+            <li>No district, road-stretch or day-of-week data are published.</li>
+            <li>Causes such as drunk driving are what police wrote down, and are widely believed to be under-recorded.</li>
+            <li>Deaths by time of day are not published.</li>
+            <li>Rates per vehicle and per km use 2022 denominators for 2024 counts.</li>
+          </ul>
+          <h3>Data and code</h3>
+          <ul class="links" id="dataLinks"></ul>
+          <p class="note">Code is MIT licensed. The processed data is CC BY 4.0. Please credit MoRTH as the original source. This is an independent project and not an official publication.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Source: Ministry of Road Transport and Highways, <em>Road Accidents in India</em>, <span id="fEdition">2024</span> edition. Independent analysis of the published tables.</p>
+  </div>
+</footer>
+
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<script src="assets/app.js"></script>
+</body>
+</html>
